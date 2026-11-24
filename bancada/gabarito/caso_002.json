@@ -1,0 +1,12 @@
+{
+  "id": "caso_002",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Rim direito tópico, de dimensões normais, com cisto cortical simples de 1,2 cm no terço médio, sem cálculos ou hidronefrose.",
+      "fato": "Nefrectomia total direita em 14/04/2021.",
+      "doc": "doc1"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "caso_004",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Dário Nunes Fictício",
+    "sexo": "M",
+    "nascimento": "1964-10-21",
+    "prontuario": "FIC-0004"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0004",
+    "data": "2026-11-21",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Perda ponderal a esclarecer."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2024-06-09",
+      "texto": "Pronto atendimento. Paciente apresentou urticária generalizada e prurido minutos após a injeção de contraste iodado durante TC de tórax. Medicado, com melhora completa. Registrada alergia a contraste iodado no prontuário."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-15",
+      "texto": "Ambulatório de clínica médica. Perda de 6 kg em 4 meses, com hiporexia. Antecedente: reação alérgica a contraste iodado em 2024. Creatinina 0,9 mg/dL em 14/11/2026. Solicito TC de abdome total."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Fígado de dimensões normais, contornos regulares e atenuação homogênea. Vesícula biliar de paredes finas, sem cálculos. Vias biliares sem dilatação. Pâncreas, baço e adrenais sem alterações. Rins tópicos, sem cálculos ou hidronefrose. Alças intestinais sem espessamentos parietais. Sem linfonodomegalias. Sem líquido livre.\n\nIMPRESSÃO: Exame sem alterações significativas."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "caso_003",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Celina Prado Fictícia",
+    "sexo": "F",
+    "nascimento": "1977-01-05",
+    "prontuario": "FIC-0003"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0003",
+    "data": "2026-11-20",
+    "exame": "RM de abdome superior com contraste",
+    "indicacao": "Controle de nódulo hepático."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2025-11-12",
+      "texto": "RM de abdome superior com contraste. Nódulo no segmento VI do fígado, medindo 1,4 cm, de natureza indeterminada. Demais segmentos hepáticos sem lesões focais. Sugere-se controle evolutivo."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-03",
+      "texto": "Ambulatório de hepatologia. Paciente assintomática, em acompanhamento de nódulo hepático identificado em RM de novembro de 2025. Sem hepatopatia crônica conhecida. Creatinina 0,7 mg/dL em 03/11/2026. Nega alergias. Solicito RM de controle."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de abdome superior, com sequências multiplanares ponderadas em T1 e T2, difusão e estudo dinâmico após a injeção endovenosa de contraste paramagnético.\n\nRELATÓRIO: Sem exames anteriores disponíveis para comparação. Fígado de dimensões normais e contornos regulares. Nódulo no segmento VI, medindo 2,3 cm, com hipersinal em T2 e realce após o contraste. Demais segmentos hepáticos sem lesões focais. Vesícula biliar, vias biliares, pâncreas, baço, adrenais e rins sem alterações.\n\nIMPRESSÃO: Nódulo hepático no segmento VI, medindo 2,3 cm, de natureza indeterminada."
+}

@@ -1,0 +1,22 @@
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+
+# Contexto vindo da conversa: cita colegas pelo nome; fica só neste computador
+HANDOFF_IA_local_guardrails.md
+
+# Tráfego capturado (pode conter dados de paciente e tokens de sessão)
+*.har
+
+# Dados reais: nunca saem da máquina do hospital
+dados_locais/
+
+# Imagens e exportações clínicas
+*.dcm
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc

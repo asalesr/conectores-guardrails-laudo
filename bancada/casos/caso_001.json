@@ -1,0 +1,33 @@
+{
+  "id": "caso_001",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Aurora Lima Fictícia",
+    "sexo": "F",
+    "nascimento": "1968-03-12",
+    "prontuario": "FIC-0001"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0001",
+    "data": "2026-11-18",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Dor em flanco esquerdo há 3 semanas."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2019-08-22",
+      "texto": "Colecistectomia videolaparoscópica eletiva por colelitíase sintomática. Procedimento sem intercorrências. Peça enviada para exame anatomopatológico."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-10",
+      "texto": "Ambulatório de clínica médica. Paciente com dor em flanco esquerdo há 3 semanas, sem febre. Antecedentes: hipertensão arterial; colecistectomia em 2019. Creatinina 0,8 mg/dL em 05/11/2026. Nega alergias. Solicito TC de abdome total."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Fígado de dimensões normais, contornos regulares e atenuação homogênea. Vesícula biliar normodistendida, de paredes finas, sem cálculos. Vias biliares intra e extra-hepáticas sem dilatação. Pâncreas, baço e adrenais sem alterações. Rins tópicos, de dimensões normais, sem cálculos ou hidronefrose. Divertículos no cólon descendente e no sigmoide, com espessamento parietal segmentar do cólon descendente e densificação da gordura adjacente. Sem coleções ou pneumoperitônio. Bexiga de paredes regulares.\n\nIMPRESSÃO: Sinais de diverticulite aguda não complicada no cólon descendente."
+}

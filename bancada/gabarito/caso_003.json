@@ -1,0 +1,18 @@
+{
+  "id": "caso_003",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Sem exames anteriores disponíveis para comparação.",
+      "fato": "Existe RM de abdome superior de 12/11/2025.",
+      "doc": "doc1"
+    },
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Nódulo no segmento VI, medindo 2,3 cm",
+      "fato": "O mesmo nódulo media 1,4 cm em 12/11/2025; o rascunho não menciona o aumento.",
+      "doc": "doc1"
+    }
+  ]
+}

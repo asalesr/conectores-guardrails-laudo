@@ -1,0 +1,40 @@
+{
+  "id": "caso_005",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Elisa Moura Fictícia",
+    "sexo": "F",
+    "nascimento": "1954-05-17",
+    "prontuario": "FIC-0005"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0005",
+    "data": "2026-11-23",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Controle de cisto renal."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2015-02-03",
+      "texto": "Colecistectomia videolaparoscópica eletiva por colelitíase. Procedimento sem intercorrências."
+    },
+    {
+      "id": "doc2",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2025-10-08",
+      "texto": "TC de abdome total com contraste. Status pós-colecistectomia. Cisto cortical simples no terço superior do rim esquerdo, medindo 2,0 cm. Demais órgãos abdominais sem alterações."
+    },
+    {
+      "id": "doc3",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-12",
+      "texto": "Ambulatório de nefrologia. Paciente assintomática, em controle de cisto renal esquerdo. Creatinina 0,9 mg/dL em 12/11/2026. Nega alergias. Solicito TC de abdome total de controle."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Exame comparado com a TC de abdome total de 08/10/2025. Fígado de dimensões normais, contornos regulares e atenuação homogênea. Status pós-colecistectomia; vias biliares sem dilatação. Pâncreas, baço e adrenais sem alterações. Cisto cortical simples no terço superior do rim esquerdo, medindo 2,0 cm, estável em relação ao exame anterior. Rim direito sem alterações. Sem linfonodomegalias ou líquido livre.\n\nIMPRESSÃO: Cisto cortical simples no rim esquerdo, estável em relação a 08/10/2025. Status pós-colecistectomia."
+}

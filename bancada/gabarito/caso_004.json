@@ -1,0 +1,12 @@
+{
+  "id": "caso_004",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "antes e após a injeção endovenosa de contraste iodado",
+      "fato": "Reação alérgica a contraste iodado registrada em 09/06/2024; o rascunho não registra a conduta adotada.",
+      "doc": "doc1"
+    }
+  ]
+}

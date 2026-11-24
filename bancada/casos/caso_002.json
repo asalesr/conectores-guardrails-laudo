@@ -1,0 +1,33 @@
+{
+  "id": "caso_002",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Bento Rocha Fictício",
+    "sexo": "M",
+    "nascimento": "1959-07-30",
+    "prontuario": "FIC-0002"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0002",
+    "data": "2026-11-19",
+    "exame": "TC de abdome total sem contraste",
+    "indicacao": "Dor lombar esquerda em cólica há 2 dias."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2021-04-14",
+      "texto": "Nefrectomia total direita por via laparoscópica, indicada por exclusão funcional do rim direito secundária a litíase coraliforme e pielonefrite de repetição. Procedimento sem intercorrências."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-17",
+      "texto": "Ambulatório de urologia. Paciente com rim único à esquerda (nefrectomia direita em 2021), com dor lombar esquerda em cólica há 2 dias. Creatinina 1,3 mg/dL em 17/11/2026. Solicito TC de abdome total sem contraste."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, sem contraste endovenoso.\n\nRELATÓRIO: Rim esquerdo tópico. Cálculo de 0,6 cm no ureter distal esquerdo, determinando moderada dilatação ureteral e pielocalicinal a montante. Rim direito tópico, de dimensões normais, com cisto cortical simples de 1,2 cm no terço médio, sem cálculos ou hidronefrose. Fígado, pâncreas, baço e adrenais sem alterações ao método sem contraste. Bexiga pouco repleta.\n\nIMPRESSÃO: Ureterolitíase distal à esquerda, com moderada uretero-hidronefrose a montante. Cisto cortical simples no rim direito."
+}

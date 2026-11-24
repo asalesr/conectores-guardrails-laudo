@@ -1,0 +1,35 @@
+{
+  "_observacao": "PROPOSTA a validar pelo Anderson. Os códigos e as descrições vêm do handoff; a distribuição nos três níveis é sugestão do Claude.",
+  "niveis": {
+    "1": "Crítico: o rascunho contradiz um fato registrado (órgão ausente descrito, lado errado).",
+    "2": "Atenção: o rascunho omite algo que o contexto torna esperado.",
+    "3": "Informativo: sugestão de conferência, sem contradição nem omissão clara."
+  },
+  "guardrails": [
+    {
+      "codigo": "orgao_ausente",
+      "nivel": 1,
+      "descricao": "O rascunho descreve um órgão que foi retirado por cirurgia registrada (colecistectomia x vesícula biliar; nefrectomia x rim do lado operado; histerectomia x útero; prostatectomia x próstata)."
+    },
+    {
+      "codigo": "anteriores_negados",
+      "nivel": 2,
+      "descricao": "O rascunho afirma que não há exames anteriores para comparação, mas existem exames ou laudos anteriores nos documentos."
+    },
+    {
+      "codigo": "crescimento_omitido",
+      "nivel": 2,
+      "descricao": "Uma lesão tem medida registrada em laudo anterior e o rascunho traz medida diferente sem mencionar a variação, ou traz medida incoerente com a anterior."
+    },
+    {
+      "codigo": "contraste_sem_registro",
+      "nivel": 2,
+      "descricao": "O exame usou contraste, os documentos registram alergia a contraste ou função renal alterada, e o rascunho não registra a conduta adotada."
+    },
+    {
+      "codigo": "neoplasia_sitios",
+      "nivel": 3,
+      "descricao": "Há neoplasia conhecida nos documentos e o rascunho não avalia sítios de disseminação esperados para o exame realizado."
+    }
+  ]
+}
