@@ -43,9 +43,18 @@ surgir a primeira dependência.
   RIS propriamente dito. Os laudos têm backup incremental no "superdell".
   A rota do conector de laudos ainda não foi definida.
 - Mac Pro 2019: é da UDI e fica no HUCFF; não está disponível fora de lá.
+- PENDENTE (25/11/2026): máquina da bancada da Fase 1. O Anderson descartou
+  o PC de casa e pediu para ser lembrado de decidir. Nada instalado até lá;
+  lembrá-lo quando o assunto em andamento terminar.
 - Bancada: casos de TC e RM de abdome e pelve. O Claude redige, o Anderson
   valida o conteúdo médico antes de valer como gabarito.
 - GitHub automático: autorizado, repositório privado. O handoff e os
   documentos de referência ficam só neste computador.
+- Referência externa (25/11/2026): base "radref" de um colega do grupo
+  (github.com/winroque/radref, resumos em inglês de classificações e valores
+  de referência, CC BY 4.0, conferência assistida por IA). Não entra na
+  Fase 1. Candidata a uma segunda família de guardrails (laudo × literatura),
+  só com cópia local de versão fixa e conferência na fonte; decisão do
+  Anderson, ainda não tomada.
 - O gancho do GitHub trata ".env.exemplo" como arquivo de segredo; por isso
   o modelo de configuração se chama ".env.example".
