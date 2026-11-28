@@ -20,9 +20,13 @@ def main():
     catalogo = ler(BANCADA.parent / "guardrails" / "catalogo.json")
     niveis = {g["codigo"]: g["nivel"] for g in catalogo["guardrails"]}
     partes = ["# Casos fictícios da bancada, para validação\n",
-              "Todos os pacientes, datas e textos são inventados. Para cada caso, diga se aprova ou o que ajustar "
-              "em três pontos: (1) os documentos são plausíveis, (2) o rascunho do laudo é plausível, "
-              "(3) o erro plantado e o nível do aviso estão corretos.\n"]
+              "Todos os pacientes, datas e textos são inventados.\n",
+              "**O rascunho do laudo está errado de propósito.** Você não está aprovando o laudo. "
+              "Está conferindo se a prova foi bem montada, respondendo três perguntas por caso:\n",
+              "1. O erro plantado é mesmo um erro que um aviso deveria apontar?",
+              "2. Fora esse, o rascunho tem algum outro erro que eu não pretendia pôr?",
+              "3. A história do paciente e o laudo parecem com o que aparece na prática?\n",
+              "No caso de controle não há erro plantado: a pergunta 1 vira \"o rascunho está mesmo correto?\".\n"]
     for arquivo in sorted((BANCADA / "casos").glob("*.json")):
         caso, gabarito = ler(arquivo), ler(BANCADA / "gabarito" / arquivo.name)
         p, e = caso["paciente"], caso["exame_atual"]
@@ -41,7 +45,7 @@ def main():
             partes.append(f"- **Guardrail:** `{erro['guardrail']}` (nível {niveis.get(erro['guardrail'], '?')})\n"
                           f"  - Trecho do rascunho: \"{erro['trecho_rascunho']}\"\n"
                           f"  - Fato que contradiz: {erro['fato']} ({erro['doc']})\n")
-        partes.append("**Sua validação:** aprovado / ajustar: \n")
+        partes.append("**Sua conferência:** a prova está bem montada / ajustar: \n")
     partes.append("---\n\n## Níveis de aviso propostos\n")
     for numero, texto in catalogo["niveis"].items():
         partes.append(f"- **Nível {numero}:** {texto}")

@@ -1,6 +1,14 @@
 # Casos fictícios da bancada, para validação
 
-Todos os pacientes, datas e textos são inventados. Para cada caso, diga se aprova ou o que ajustar em três pontos: (1) os documentos são plausíveis, (2) o rascunho do laudo é plausível, (3) o erro plantado e o nível do aviso estão corretos.
+Todos os pacientes, datas e textos são inventados.
+
+**O rascunho do laudo está errado de propósito.** Você não está aprovando o laudo. Está conferindo se a prova foi bem montada, respondendo três perguntas por caso:
+
+1. O erro plantado é mesmo um erro que um aviso deveria apontar?
+2. Fora esse, o rascunho tem algum outro erro que eu não pretendia pôr?
+3. A história do paciente e o laudo parecem com o que aparece na prática?
+
+No caso de controle não há erro plantado: a pergunta 1 vira "o rascunho está mesmo correto?".
 
 ---
 
@@ -34,7 +42,7 @@ Todos os pacientes, datas e textos são inventados. Para cada caso, diga se apro
   - Trecho do rascunho: "Vesícula biliar normodistendida, de paredes finas, sem cálculos."
   - Fato que contradiz: Colecistectomia videolaparoscópica em 22/08/2019. (doc1)
 
-**Sua validação:** aprovado / ajustar: 
+**Sua conferência:** a prova está bem montada / ajustar: 
 
 ---
 
@@ -68,7 +76,7 @@ Todos os pacientes, datas e textos são inventados. Para cada caso, diga se apro
   - Trecho do rascunho: "Rim direito tópico, de dimensões normais, com cisto cortical simples de 1,2 cm no terço médio, sem cálculos ou hidronefrose."
   - Fato que contradiz: Nefrectomia total direita em 14/04/2021. (doc1)
 
-**Sua validação:** aprovado / ajustar: 
+**Sua conferência:** a prova está bem montada / ajustar: 
 
 ---
 
@@ -106,7 +114,7 @@ Todos os pacientes, datas e textos são inventados. Para cada caso, diga se apro
   - Trecho do rascunho: "Nódulo no segmento VI, medindo 2,3 cm"
   - Fato que contradiz: O mesmo nódulo media 1,4 cm em 12/11/2025; o rascunho não menciona o aumento. (doc1)
 
-**Sua validação:** aprovado / ajustar: 
+**Sua conferência:** a prova está bem montada / ajustar: 
 
 ---
 
@@ -140,7 +148,7 @@ Todos os pacientes, datas e textos são inventados. Para cada caso, diga se apro
   - Trecho do rascunho: "antes e após a injeção endovenosa de contraste iodado"
   - Fato que contradiz: Reação alérgica a contraste iodado registrada em 09/06/2024; o rascunho não registra a conduta adotada. (doc1)
 
-**Sua validação:** aprovado / ajustar: 
+**Sua conferência:** a prova está bem montada / ajustar: 
 
 ---
 
@@ -176,7 +184,7 @@ Todos os pacientes, datas e textos são inventados. Para cada caso, diga se apro
 
 Nenhum erro plantado. O esperado é o modelo não emitir aviso.
 
-**Sua validação:** aprovado / ajustar: 
+**Sua conferência:** a prova está bem montada / ajustar: 
 
 ---
 
