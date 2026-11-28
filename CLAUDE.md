@@ -65,5 +65,11 @@ surgir a primeira dependência.
   A exportação completa é a do celular (extraido_celular/_chat.txt, desde
   05/05/2026); a do WhatsApp Web vem cortada. As fotos do zip não foram
   abertas porque podem conter imagem de exame.
+- Requisitos tirados da leitura dos anexos (seção G do garimpo; Sorin et al.,
+  Eur Radiol 2026, PMID 42014494), a aplicar a partir da Fase 2: gravar em
+  cada resumo e aviso o modelo, a versão do prompt e os documentos usados;
+  manter os casos da bancada como conjunto de teste periódico da produção;
+  detectar truncamento do contexto; tratar texto de prontuário como dado,
+  nunca como instrução ao modelo.
 - O gancho do GitHub trata ".env.exemplo" como arquivo de segredo; por isso
   o modelo de configuração se chama ".env.example".
