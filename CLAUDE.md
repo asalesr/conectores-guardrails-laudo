@@ -51,8 +51,11 @@ surgir a primeira dependência.
   velocidade continuam em aberto.
 - Estado da bancada em 28/11/2026: 20 casos, todos com gabarito
   validado pelo Anderson nessa data (documento de leitura em
-  bancada/casos_para_validar.md, regenerado por gerar_revisao.py). Os níveis
-  de aviso do catálogo ainda são proposta, sem validação. Três
+  bancada/casos_para_validar.md, regenerado por gerar_revisao.py). Os três
+  níveis de aviso do catálogo também foram validados por ele em 28/11/2026.
+  O identificador de versão dos prompts passou a considerar só o que o
+  modelo recebe; a versão antes chamada ddef4cd207 é a mesma que a3dedd1e08
+  (as pastas foram renomeadas, os arquivos antigos guardam o nome velho). Três
   rodadas do modelo gratuito de 30B: todos os erros plantados detectados nos
   casos rodados (14 de 20 na última; os casos 15 a 20 pararam no limite
   diário de pedidos gratuitos). Com o mesmo prompt, duas rodadas deram

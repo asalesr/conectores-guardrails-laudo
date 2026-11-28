@@ -1,5 +1,5 @@
 {
-  "_observacao": "PROPOSTA a validar pelo Anderson. Os códigos e as descrições vêm do handoff; a distribuição nos três níveis é sugestão do Claude.",
+  "_observacao": "Códigos e descrições vêm do handoff; a distribuição nos três níveis foi proposta pelo Claude e validada pelo Anderson em 28/11/2026.",
   "niveis": {
     "1": "Crítico: o rascunho contradiz um fato registrado (órgão ausente descrito, lado errado).",
     "2": "Atenção: o rascunho omite algo que o contexto torna esperado.",

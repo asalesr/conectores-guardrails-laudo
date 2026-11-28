@@ -168,9 +168,11 @@ def main():
         nome: (BANCADA / "prompts" / f"{nome}.md").read_text(encoding="utf-8")
         for nome in ("resumo", "guardrails")
     }
-    # Identifica a versão dos prompts e do catálogo, para não comparar rodadas diferentes sem saber.
+    # Identifica a versão do que o modelo recebe (os dois prompts e a lista de guardrails),
+    # para não comparar rodadas diferentes sem saber. Notas e níveis do catálogo não entram.
+    lista_guardrails = "\n".join(f'- {g["codigo"]}: {g["descricao"]}' for g in catalogo["guardrails"])
     versao_prompts = hashlib.sha256(
-        (prompts["resumo"] + prompts["guardrails"] + CATALOGO.read_text(encoding="utf-8")).encode("utf-8")
+        (prompts["resumo"] + prompts["guardrails"] + lista_guardrails).encode("utf-8")
     ).hexdigest()[:10]
 
     servidor = urllib.parse.urlparse(args.url).hostname or ""
