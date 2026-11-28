@@ -51,8 +51,10 @@ surgir a primeira dependência.
   velocidade continuam em aberto.
 - Estado da bancada em 28/11/2026: 5 casos-piloto ainda sem validação médica
   do Anderson. Uma rodada com modelo gratuito de 30B detectou 5 de 5 erros
-  plantados; em duas rodadas iguais o resultado variou (um falso alerta em
-  uma delas), então cada modelo precisa de rodadas repetidas. As filas
+  plantados nas duas rodadas feitas. A segunda, com o prompt de resumo
+  corrigido, trouxe um falso alerta que a primeira não teve; ainda não se
+  sabe se foi o prompt ou variação do modelo, então cada configuração
+  precisa de rodadas repetidas. As filas
   gratuitas do Gemma 4 recusaram por excesso de uso; o Qwen 3.8 de 27B não
   tem variante gratuita.
 - Bancada: casos de TC e RM de abdome e pelve. O Claude redige, o Anderson
