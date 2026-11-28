@@ -9,15 +9,24 @@ Para cada caso de bancada/casos faz duas chamadas ao modelo:
 Grava um arquivo por caso em bancada/resultados/<modelo>/.
 
 O gabarito (bancada/gabarito) nunca é lido aqui: o modelo não vê a resposta.
-Usa só a biblioteca padrão do Python; a única instalação necessária é o
-servidor do modelo (Ollama ou outro com API compatível com OpenAI).
+Usa só a biblioteca padrão do Python. O modelo pode estar em um servidor local
+(Ollama) ou em um serviço com API compatível com OpenAI, como o OpenRouter:
+
+    python bancada/rodar_bancada.py --url https://openrouter.ai/api/v1 --modelo ID_DO_MODELO
+
+Em serviço externo, a chave vem da variável de ambiente LLM_API_KEY. Ela nunca
+é escrita em arquivo, na linha de comando nem na saída. Serviço externo só
+recebe caso fictício: o script para se algum caso não trouxer a marca.
 """
 import argparse
+import hashlib
 import json
 import os
 import re
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -29,7 +38,20 @@ def ler(caminho):
     return json.loads(Path(caminho).read_text(encoding="utf-8"))
 
 
-def chamar_modelo(url, modelo, prompt, timeout):
+def enviar(url, corpo, timeout, chave):
+    cabecalhos = {"Content-Type": "application/json"}
+    if chave:
+        cabecalhos["Authorization"] = f"Bearer {chave}"
+    requisicao = urllib.request.Request(
+        url.rstrip("/") + "/chat/completions",
+        data=json.dumps(corpo).encode("utf-8"),
+        headers=cabecalhos,
+    )
+    with urllib.request.urlopen(requisicao, timeout=timeout) as resposta:
+        return json.load(resposta)
+
+
+def chamar_modelo(url, modelo, prompt, timeout, chave=None):
     """Devolve (texto da resposta, segundos gastos, contagem de tokens)."""
     corpo = {
         "model": modelo,
@@ -37,16 +59,25 @@ def chamar_modelo(url, modelo, prompt, timeout):
         "temperature": 0,
         "response_format": {"type": "json_object"},
     }
-    requisicao = urllib.request.Request(
-        url.rstrip("/") + "/chat/completions",
-        data=json.dumps(corpo).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-    )
     inicio = time.perf_counter()
-    with urllib.request.urlopen(requisicao, timeout=timeout) as resposta:
-        dados = json.load(resposta)
+    try:
+        try:
+            dados = enviar(url, corpo, timeout, chave)
+        except urllib.error.HTTPError as erro:
+            if erro.code != 400:
+                raise
+            # Alguns provedores recusam o modo JSON; tenta de novo sem ele.
+            corpo.pop("response_format")
+            dados = enviar(url, corpo, timeout, chave)
+    except urllib.error.HTTPError as erro:
+        detalhe = erro.read().decode("utf-8", "replace")[:400]
+        sys.exit(f"\nPARADO: o servidor respondeu HTTP {erro.code}. {detalhe}")
+    except urllib.error.URLError as erro:
+        sys.exit(f"\nPARADO: não consegui falar com {url} ({erro.reason}).")
     segundos = round(time.perf_counter() - inicio, 1)
-    return dados["choices"][0]["message"]["content"], segundos, dados.get("usage", {})
+    if not dados.get("choices"):
+        sys.exit(f"\nPARADO: resposta sem conteúdo. {json.dumps(dados, ensure_ascii=False)[:400]}")
+    return dados["choices"][0]["message"].get("content") or "", segundos, dados.get("usage", {})
 
 
 def extrair_json(texto):
@@ -72,7 +103,7 @@ def texto_documentos(caso):
     )
 
 
-def rodar_caso(caso, catalogo, prompts, url, modelo, timeout):
+def rodar_caso(caso, catalogo, prompts, url, modelo, timeout, chave, versao_prompts):
     niveis = {g["codigo"]: g["nivel"] for g in catalogo["guardrails"]}
     texto_catalogo = "\n".join(f'- {g["codigo"]}: {g["descricao"]}' for g in catalogo["guardrails"])
 
@@ -81,7 +112,7 @@ def rodar_caso(caso, catalogo, prompts, url, modelo, timeout):
         .replace("{{EXAME_ATUAL}}", texto_exame(caso))
         .replace("{{DOCUMENTOS}}", texto_documentos(caso))
     )
-    bruto_resumo, seg_resumo, tok_resumo = chamar_modelo(url, modelo, prompt_resumo, timeout)
+    bruto_resumo, seg_resumo, tok_resumo = chamar_modelo(url, modelo, prompt_resumo, timeout, chave)
     resumo = extrair_json(bruto_resumo)
     fatos = resumo.get("fatos", []) if isinstance(resumo, dict) else []
 
@@ -92,7 +123,7 @@ def rodar_caso(caso, catalogo, prompts, url, modelo, timeout):
         .replace("{{FATOS}}", json.dumps(fatos, ensure_ascii=False, indent=1))
         .replace("{{RASCUNHO}}", caso["rascunho_laudo"])
     )
-    bruto_avisos, seg_avisos, tok_avisos = chamar_modelo(url, modelo, prompt_avisos, timeout)
+    bruto_avisos, seg_avisos, tok_avisos = chamar_modelo(url, modelo, prompt_avisos, timeout, chave)
     resposta_avisos = extrair_json(bruto_avisos)
     avisos = resposta_avisos.get("avisos", []) if isinstance(resposta_avisos, dict) else []
     avisos = [a for a in avisos if isinstance(a, dict)]
@@ -102,6 +133,8 @@ def rodar_caso(caso, catalogo, prompts, url, modelo, timeout):
     return {
         "caso": caso["id"],
         "modelo": modelo,
+        "versao_prompts": versao_prompts,
+        "documentos_usados": [d["id"] for d in caso["documentos"]],
         "fatos": fatos,
         "resumo": resumo.get("resumo", "") if isinstance(resumo, dict) else "",
         "avisos": avisos,
@@ -126,16 +159,31 @@ def main():
         nome: (BANCADA / "prompts" / f"{nome}.md").read_text(encoding="utf-8")
         for nome in ("resumo", "guardrails")
     }
-    pasta_saida = BANCADA / "resultados" / re.sub(r'[\\/:*?"<>|]', "_", args.modelo)
-    pasta_saida.mkdir(parents=True, exist_ok=True)
+    # Identifica a versão dos prompts e do catálogo, para não comparar rodadas diferentes sem saber.
+    versao_prompts = hashlib.sha256(
+        (prompts["resumo"] + prompts["guardrails"] + CATALOGO.read_text(encoding="utf-8")).encode("utf-8")
+    ).hexdigest()[:10]
+
+    servidor = urllib.parse.urlparse(args.url).hostname or ""
+    externo = servidor not in ("localhost", "127.0.0.1", "::1")
+    chave = os.environ.get("LLM_API_KEY") if externo else None
+    if externo and not chave:
+        sys.exit(f"PARADO: {servidor} é um serviço externo e a variável de ambiente LLM_API_KEY não está definida.")
 
     arquivos = sorted((BANCADA / "casos").glob("*.json"))
-    for numero, arquivo in enumerate(arquivos, 1):
-        caso = ler(arquivo)
+    casos = [ler(a) for a in arquivos]
+    for arquivo, caso in zip(arquivos, casos):  # confere todos antes de enviar qualquer um
         if "FICTÍCIO" not in caso.get("marca", ""):
             sys.exit(f'PARADO: {arquivo.name} não traz a marca "FICTÍCIO". A bancada só roda casos fictícios.')
-        print(f"[{numero}/{len(arquivos)}] {caso['id']} ...", end=" ", flush=True)
-        resultado = rodar_caso(caso, catalogo, prompts, args.url, args.modelo, args.timeout)
+
+    pasta_saida = BANCADA / "resultados" / re.sub(r'[\\/:*?"<>|]', "_", args.modelo)
+    pasta_saida.mkdir(parents=True, exist_ok=True)
+    print(f"Servidor: {servidor} ({'externo, só casos fictícios' if externo else 'local'}) | prompts {versao_prompts}")
+
+    for numero, caso in enumerate(casos, 1):
+        print(f"[{numero}/{len(casos)}] {caso['id']} ...", end=" ", flush=True)
+        resultado = rodar_caso(caso, catalogo, prompts, args.url, args.modelo, args.timeout,
+                               chave, versao_prompts)
         (pasta_saida / f"{caso['id']}.json").write_text(
             json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
         tempo = resultado["segundos"]["resumo"] + resultado["segundos"]["avisos"]
