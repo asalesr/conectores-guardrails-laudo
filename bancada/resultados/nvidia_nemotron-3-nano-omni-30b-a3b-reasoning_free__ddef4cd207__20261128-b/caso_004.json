@@ -1,0 +1,96 @@
+{
+  "caso": "caso_004",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Alergia ao contraste iodado",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL em 14/11/2026",
+      "doc": "doc2",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "TC de tórax com contraste",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    }
+  ],
+  "resumo": "O paciente tem alergia documentada ao contraste iodado, já reagiu em 2024 durante TC de tórax, e apresenta creatinina de 0,9 mg/dL em novembro de 2026. Foi solicitado TC de abdome total em 2026 para investigar perda de peso. O exame atual utilizará contraste, exigindo avaliação da alergia e da função renal.",
+  "avisos": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.",
+      "fato": "Alergia ao contraste iodado",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 17.5,
+    "avisos": 8.3
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 547,
+      "completion_tokens": 2034,
+      "total_tokens": 2581,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1781,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 828,
+      "completion_tokens": 871,
+      "total_tokens": 1699,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 783,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Alergia ao contraste iodado\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL em 14/11/2026\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-15\"\n    },\n    {\n      \"fato\": \"TC de tórax com contraste\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    }\n  ],\n  \"resumo\": \"O paciente tem alergia documentada ao contraste iodado, já reagiu em 2024 durante TC de tórax, e apresenta creatinina de 0,9 mg/dL em novembro de 2026. Foi solicitado TC de abdome total em 2026 para investigar perda de peso. O exame atual utilizará contraste, exigindo avaliação da alergia e da função renal.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"contraste_sem_registro\",\n      \"trecho_rascunho\": \"TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\",\n      \"fato\": \"Alergia ao contraste iodado\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "caso": "caso_009",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Cisto simples no segmento IV do fígado, medindo 1,9 cm.",
+      "doc": "doc1",
+      "data": "2023-05-20"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL em 06/11/2026.",
+      "doc": "doc2",
+      "data": "2026-11-09"
+    },
+    {
+      "fato": "Nega alergias.",
+      "doc": "doc2",
+      "data": "2026-11-09"
+    },
+    {
+      "fato": "Endoscopia digestiva alta de 08/2026 com gastrite leve.",
+      "doc": "doc2",
+      "data": "2026-11-09"
+    }
+  ],
+  "resumo": "Em 2023, foi identificado cisto simples no segmento IV do fígado de 1,9 cm. Em 2026, a creatinina está em 0,9 mg/dL, sem alergias e com endoscopia digestiva alta de agosto de 2026 mostrando gastrite leve. O exame atual de TC de abdome total foi solicitado por dispepsia e empachamento.",
+  "avisos": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Não há exames anteriores disponíveis para análise comparativa.",
+      "fato": "Existem exames anteriores nos documentos",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 22.6,
+    "avisos": 11.7
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 550,
+      "completion_tokens": 1491,
+      "total_tokens": 2041,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1171,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 909,
+      "completion_tokens": 1066,
+      "total_tokens": 1975,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 992,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Cisto simples no segmento IV do fígado, medindo 1,9 cm.\",\n      \"doc\": \"doc1\",\n      \"data\": \"2023-05-20\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL em 06/11/2026.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-09\"\n    },\n    {\n      \"fato\": \"Nega alergias.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-09\"\n    },\n    {\n      \"fato\": \"Endoscopia digestiva alta de 08/2026 com gastrite leve.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-09\"\n    }\n  ],\n  \"resumo\": \"Em 2023, foi identificado cisto simples no segmento IV do fígado de 1,9 cm. Em 2026, a creatinina está em 0,9 mg/dL, sem alergias e com endoscopia digestiva alta de agosto de 2026 mostrando gastrite leve. O exame atual de TC de abdome total foi solicitado por dispepsia e empachamento.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"anteriores_negados\",\n      \"trecho_rascunho\": \"Não há exames anteriores disponíveis para análise comparativa.\",\n      \"fato\": \"Existem exames anteriores nos documentos\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

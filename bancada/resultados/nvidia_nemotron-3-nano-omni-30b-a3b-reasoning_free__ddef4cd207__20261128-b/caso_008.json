@@ -1,0 +1,95 @@
+{
+  "caso": "caso_008",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1"
+  ],
+  "fatos": [
+    {
+      "fato": "Nefrectomia esquerda (removal of left kidney) em 2018",
+      "doc": "doc1",
+      "data": "2026-11-11"
+    },
+    {
+      "fato": "Creatinina 1,1 mg/dL em 09/11/2026",
+      "doc": "doc1",
+      "data": "2026-11-11"
+    },
+    {
+      "fato": "Colonoscopia de 2024 sem alterações",
+      "doc": "doc1",
+      "data": "2026-11-11"
+    }
+  ],
+  "resumo": "O paciente possui nefrectomia esquerda realizada em 2018 e creatinina de 1,1 mg/dL em 9 de novembro de 2026, indicando função renal estável. A última colonoscopia, realizada em 2024, não evidenciou alterações. Em 24 de novembro de 2026, foi solicitado TC de abdome total sem contraste para investigar dor abdominal difusa e distensão de um mês.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Rins tópicos, de dimensões e contornos normais, sem cálculos ou hidronefrose.",
+      "fato": "Nefrectomia esquerda (removal of left kidney) em 2018",
+      "doc": "doc1",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 13.1,
+    "avisos": 6.4
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 519,
+      "completion_tokens": 1597,
+      "total_tokens": 2116,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1315,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 846,
+      "completion_tokens": 604,
+      "total_tokens": 1450,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 508,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Nefrectomia esquerda (removal of left kidney) em 2018\",\n      \"doc\": \"doc1\",\n      \"data\": \"2026-11-11\"\n    },\n    {\n      \"fato\": \"Creatinina 1,1 mg/dL em 09/11/2026\",\n      \"doc\": \"doc1\",\n      \"data\": \"2026-11-11\"\n    },\n    {\n      \"fato\": \"Colonoscopia de 2024 sem alterações\",\n      \"doc\": \"doc1\",\n      \"data\": \"2026-11-11\"\n    }\n  ],\n  \"resumo\": \"O paciente possui nefrectomia esquerda realizada em 2018 e creatinina de 1,1 mg/dL em 9 de novembro de 2026, indicando função renal estável. A última colonoscopia, realizada em 2024, não evidenciou alterações. Em 24 de novembro de 2026, foi solicitado TC de abdome total sem contraste para investigar dor abdominal difusa e distensão de um mês.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Rins tópicos, de dimensões e contornos normais, sem cálculos ou hidronefrose.\",\n      \"fato\": \"Nefrectomia esquerda (removal of left kidney) em 2018\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

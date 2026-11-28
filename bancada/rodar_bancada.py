@@ -159,6 +159,8 @@ def main():
     parser.add_argument("--url", default=os.environ.get("LLM_URL", "http://localhost:11434/v1"),
                         help="endereço da API compatível com OpenAI")
     parser.add_argument("--timeout", type=int, default=1800, help="segundos de espera por chamada")
+    parser.add_argument("--continuar", metavar="PASTA",
+                        help="nome de uma pasta de bancada/resultados cuja rodada parou no meio; só roda os casos que faltam")
     args = parser.parse_args()
 
     catalogo = ler(CATALOGO)
@@ -183,11 +185,19 @@ def main():
         if "FICTÍCIO" not in caso.get("marca", ""):
             sys.exit(f'PARADO: {arquivo.name} não traz a marca "FICTÍCIO". A bancada só roda casos fictícios.')
 
-    # Uma pasta por modelo e por versão de prompt: mudar o prompt não apaga a rodada anterior.
-    pasta_saida = BANCADA / "resultados" / (re.sub(r'[\\/:*?"<>|]', "_", args.modelo) + "__" + versao_prompts)
+    # Uma pasta por modelo, versão de prompt e rodada: repetir ou mudar o prompt não apaga nada.
+    if args.continuar:
+        pasta_saida = BANCADA / "resultados" / args.continuar
+        if not pasta_saida.is_dir() or versao_prompts not in args.continuar:
+            sys.exit(f"PARADO: {args.continuar} não existe ou foi feita com outra versão dos prompts ({versao_prompts} é a atual).")
+    else:
+        pasta_saida = BANCADA / "resultados" / "__".join(
+            (re.sub(r'[\\/:*?"<>|]', "_", args.modelo), versao_prompts, time.strftime("%Y%m%d-%H%M")))
     print(f"Servidor: {servidor} ({'externo, só casos fictícios' if externo else 'local'}) | prompts {versao_prompts}")
 
     for numero, caso in enumerate(casos, 1):
+        if (pasta_saida / f"{caso['id']}.json").exists():
+            continue  # já feito nesta rodada (só acontece com --continuar)
         print(f"[{numero}/{len(casos)}] {caso['id']} ...", end=" ", flush=True)
         resultado = rodar_caso(caso, catalogo, prompts, args.url, args.modelo, args.timeout,
                                chave, versao_prompts)

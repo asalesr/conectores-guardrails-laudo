@@ -1,0 +1,111 @@
+{
+  "caso": "caso_007",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Prostatectomia radical robótica com linfadenectomia pélvica bilateral",
+      "doc": "doc1",
+      "data": "2020-09-02"
+    },
+    {
+      "fato": "adenocarcinoma de próstata",
+      "doc": "doc1",
+      "data": "2020-09-02"
+    },
+    {
+      "fato": "Hematúria macroscópica há 2 semanas",
+      "doc": "doc2",
+      "data": "2026-11-13"
+    },
+    {
+      "fato": "PSA indetectável em 10/2026",
+      "doc": "doc2",
+      "data": "2026-11-13"
+    },
+    {
+      "fato": "Creatinina 1,0 mg/dL",
+      "doc": "doc2",
+      "data": "2026-11-13"
+    },
+    {
+      "fato": "Nega alergias",
+      "doc": "doc2",
+      "data": "2026-11-13"
+    }
+  ],
+  "resumo": "O paciente apresenta hematúria macroscópica de 2 semanas de evolução, com histórico de prostatectomia radical robótica bilateral em 2020 por adenocarcinoma de próstata e PSA indetectável em 10/2026. A creatinina está em 1,0 mg/dL, sem alergias. Foi solicitada urotomografia para investigação da hematuria.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Próstata de dimensões aumentadas, com protrusão para o assoalho vesical.",
+      "fato": "Próstata foi retirada por cirurgia (prostatectomia) registrada",
+      "doc": "doc1",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 21.1,
+    "avisos": 8.4
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 556,
+      "completion_tokens": 1884,
+      "total_tokens": 2440,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1501,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 1054,
+      "completion_tokens": 967,
+      "total_tokens": 2021,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 876,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Prostatectomia radical robótica com linfadenectomia pélvica bilateral\",\n      \"doc\": \"doc1\",\n      \"data\": \"2020-09-02\"\n    },\n    {\n      \"fato\": \"adenocarcinoma de próstata\",\n      \"doc\": \"doc1\",\n      \"data\": \"2020-09-02\"\n    },\n    {\n      \"fato\": \"Hematúria macroscópica há 2 semanas\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-13\"\n    },\n    {\n      \"fato\": \"PSA indetectável em 10/2026\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-13\"\n    },\n    {\n      \"fato\": \"Creatinina 1,0 mg/dL\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-13\"\n    },\n    {\n      \"fato\": \"Nega alergias\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-13\"\n    }\n  ],\n  \"resumo\": \"O paciente apresenta hematúria macroscópica de 2 semanas de evolução, com histórico de prostatectomia radical robótica bilateral em 2020 por adenocarcinoma de próstata e PSA indetectável em 10/2026. A creatinina está em 1,0 mg/dL, sem alergias. Foi solicitada urotomografia para investigação da hematuria.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Próstata de dimensões aumentadas, com protrusão para o assoalho vesical.\",\n      \"fato\": \"Próstata foi retirada por cirurgia (prostatectomia) registrada\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

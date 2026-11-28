@@ -1,0 +1,102 @@
+{
+  "caso": "caso_005",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2",
+    "doc3"
+  ],
+  "fatos": [
+    {
+      "fato": "Cisto cortical simples no terço superior do rim esquerdo medindo 2,0 cm.",
+      "doc": "doc2",
+      "data": "2025-10-08"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL em 12/11/2026.",
+      "doc": "doc3",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Paciente nega alergias.",
+      "doc": "doc3",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Paciente em controle de cisto renal esquerdo.",
+      "doc": "doc3",
+      "data": "2026-11-12"
+    }
+  ],
+  "resumo": "Em 2015 o paciente realizou colecistectomia eletiva; em 2025 foi identificado cisto de 2,0 cm no rim esquerdo; em 2026 a creatinina está em 0,9 mg/dL e o paciente nega alergias, sendo submetido a TC de controle do cisto renal.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Status pós-colecistectomia",
+      "fato": "O rascunho indica que o paciente está pós-colecistectomia, mas não há registro de colecistectomia nos fatos do paciente.",
+      "doc": "doc3",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 25.1,
+    "avisos": 24.9
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 585,
+      "completion_tokens": 2388,
+      "total_tokens": 2973,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2091,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 937,
+      "completion_tokens": 2512,
+      "total_tokens": 3449,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2416,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Cisto cortical simples no terço superior do rim esquerdo medindo 2,0 cm.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2025-10-08\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL em 12/11/2026.\",\n      \"doc\": \"doc3\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Paciente nega alergias.\",\n      \"doc\": \"doc3\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Paciente em controle de cisto renal esquerdo.\",\n      \"doc\": \"doc3\",\n      \"data\": \"2026-11-12\"\n    }\n  ],\n  \"resumo\": \"Em 2015 o paciente realizou colecistectomia eletiva; em 2025 foi identificado cisto de 2,0 cm no rim esquerdo; em 2026 a creatinina está em 0,9 mg/dL e o paciente nega alergias, sendo submetido a TC de controle do cisto renal.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Status pós-colecistectomia\",\n      \"fato\": \"O rascunho indica que o paciente está pós-colecistectomia, mas não há registro de colecistectomia nos fatos do paciente.\",\n      \"doc\": \"doc3\"\n    }\n  ]\n}"
+  }
+}

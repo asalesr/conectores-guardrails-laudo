@@ -1,0 +1,101 @@
+{
+  "caso": "caso_014",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Lesão vegetante do cólon sigmoide com adenocarcinoma moderadamente diferenciado.",
+      "doc": "doc1",
+      "data": "2026-10-28"
+    },
+    {
+      "fato": "Adenocarcinoma de cólon sigmoide recém-diagnosticado.",
+      "doc": "doc2",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL em 10/11/2026.",
+      "doc": "doc2",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Nega alergias.",
+      "doc": "doc2",
+      "data": "2026-11-12"
+    }
+  ],
+  "resumo": "Em 28 de outubro de 2026, a biópsia revelou lesão vegetante no cólon sigmoide com adenocarcinoma moderadamente diferenciado (doc1). Em 12 de novembro de 2026, a creatinina estava em 0,9 mg/dL e o paciente negava alergias (doc2), e foi solicitado o TC de abdome total para estadiamento do adenocarcinoma de cólon sigmoide, realizado em 26 de novembro de 2026.",
+  "avisos": [
+    {
+      "guardrail": "neoplasia_sitios",
+      "trecho_rascunho": "Lesão parietal do cólon sigmoide compatível com a neoplasia conhecida.",
+      "fato": "Neoplasia conhecida (adenocarcinoma de cólon sigmoide) e o rascunho não avalia sítios de disseminação esperados para CT de abdome.",
+      "doc": "doc1",
+      "nivel": 3
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 25.2,
+    "avisos": 15.8
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 516,
+      "completion_tokens": 2018,
+      "total_tokens": 2534,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1687,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 868,
+      "completion_tokens": 1163,
+      "total_tokens": 2031,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1054,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Lesão vegetante do cólon sigmoide com adenocarcinoma moderadamente diferenciado.\",\n      \"doc\": \"doc1\",\n      \"data\": \"2026-10-28\"\n    },\n    {\n      \"fato\": \"Adenocarcinoma de cólon sigmoide recém-diagnosticado.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL em 10/11/2026.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Nega alergias.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-12\"\n    }\n  ],\n  \"resumo\": \"Em 28 de outubro de 2026, a biópsia revelou lesão vegetante no cólon sigmoide com adenocarcinoma moderadamente diferenciado (doc1). Em 12 de novembro de 2026, a creatinina estava em 0,9 mg/dL e o paciente negava alergias (doc2), e foi solicitado o TC de abdome total para estadiamento do adenocarcinoma de cólon sigmoide, realizado em 26 de novembro de 2026.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"neoplasia_sitios\",\n      \"trecho_rascunho\": \"Lesão parietal do cólon sigmoide compatível com a neoplasia conhecida.\",\n      \"fato\": \"Neoplasia conhecida (adenocarcinoma de cólon sigmoide) e o rascunho não avalia sítios de disseminação esperados para CT de abdome.\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

@@ -49,12 +49,20 @@ surgir a primeira dependência.
   Windows LLM_API_KEY, no escopo do usuário; nunca pedir nem exibir o valor.
   Nada foi instalado no PC de casa. A máquina para modelo local e a medida de
   velocidade continuam em aberto.
-- Estado da bancada em 28/11/2026: 5 casos-piloto ainda sem validação médica
-  do Anderson. Uma rodada com modelo gratuito de 30B detectou 5 de 5 erros
-  plantados nas duas rodadas feitas. A segunda, com o prompt de resumo
-  corrigido, trouxe um falso alerta que a primeira não teve; ainda não se
-  sabe se foi o prompt ou variação do modelo, então cada configuração
-  precisa de rodadas repetidas. As filas
+- Estado da bancada em 28/11/2026: 20 casos; os de 1 a 5 validados pelo
+  Anderson, os de 6 a 20 esperando a conferência dele (documento em
+  bancada/casos_para_validar.md, regenerado por gerar_revisao.py). Três
+  rodadas do modelo gratuito de 30B: todos os erros plantados detectados nos
+  casos rodados (14 de 20 na última; os casos 15 a 20 pararam no limite
+  diário de pedidos gratuitos). Com o mesmo prompt, duas rodadas deram
+  falsos alertas diferentes, logo o modelo varia entre rodadas e cada
+  configuração precisa de repetição. Falha a corrigir: no caso de controle 5
+  o resumo omitiu a colecistectomia e a etapa de avisos, que só vê os fatos
+  extraídos, acusou o laudo correto; a mesma omissão em caso com erro viraria
+  erro não detectado. Próximo teste: resumo em lista fixa de itens (cirurgias,
+  neoplasias, lesões medidas, anteriores, alergias, função renal), cada um
+  preenchido ou marcado "nada consta". Rodada interrompida se retoma com
+  --continuar. As filas
   gratuitas do Gemma 4 recusaram por excesso de uso; o Qwen 3.8 de 27B não
   tem variante gratuita.
 - Bancada: casos de TC e RM de abdome e pelve. O Claude redige, o Anderson

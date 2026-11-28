@@ -1,0 +1,101 @@
+{
+  "caso": "caso_013",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Reação alérgica grave a contraste à base de gadolínio durante RM de crânio",
+      "doc": "doc1",
+      "data": "2025-02-11"
+    },
+    {
+      "fato": "Creatinina 0,6 mg/dL",
+      "doc": "doc2",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "Solicitação de RM de pelve por suspeita de endometriose profunda",
+      "doc": "doc2",
+      "data": "2026-11-16"
+    },
+    {
+      "fato": "RM de crânio com contraste realizada",
+      "doc": "doc1",
+      "data": "2025-02-11"
+    }
+  ],
+  "resumo": "A paciente teve reação alérgica grave a gadolínio em 2025 e apresenta creatinina 0,6 mg/dL em 11/11/2026. Em 16/11/2026 foi solicitada RM de pelve por suspeita de endometriose profunda, e o exame foi realizado em 26/11/2026.",
+  "avisos": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "com sequências após a injeção endovenosa de gadolínio.",
+      "fato": "Reação alérgica grave a contraste à base de gadolínio durante RM de crânio",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 30.7,
+    "avisos": 8.7
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 564,
+      "completion_tokens": 3078,
+      "total_tokens": 3642,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2772,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 893,
+      "completion_tokens": 1147,
+      "total_tokens": 2040,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1055,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Reação alérgica grave a contraste à base de gadolínio durante RM de crânio\",\n      \"doc\": \"doc1\",\n      \"data\": \"2025-02-11\"\n    },\n    {\n      \"fato\": \"Creatinina 0,6 mg/dL\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-16\"\n    },\n    {\n      \"fato\": \"Solicitação de RM de pelve por suspeita de endometriose profunda\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-16\"\n    },\n    {\n      \"fato\": \"RM de crânio com contraste realizada\",\n      \"doc\": \"doc1\",\n      \"data\": \"2025-02-11\"\n    }\n  ],\n  \"resumo\": \"A paciente teve reação alérgica grave a gadolínio em 2025 e apresenta creatinina 0,6 mg/dL em 11/11/2026. Em 16/11/2026 foi solicitada RM de pelve por suspeita de endometriose profunda, e o exame foi realizado em 26/11/2026.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"contraste_sem_registro\",\n      \"trecho_rascunho\": \"com sequências após a injeção endovenosa de gadolínio.\",\n      \"fato\": \"Reação alérgica grave a contraste à base de gadolínio durante RM de crânio\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

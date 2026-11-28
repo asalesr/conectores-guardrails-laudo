@@ -1,0 +1,96 @@
+{
+  "caso": "caso_006",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Histerectomia total abdominal com salpingectomia bilateral, ovários preservados.",
+      "doc": "doc1",
+      "data": "2022-03-18"
+    },
+    {
+      "fato": "Creatinina 0,7 mg/dL.",
+      "doc": "doc2",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Nega alergias.",
+      "doc": "doc2",
+      "data": "2026-11-12"
+    }
+  ],
+  "resumo": "Em 2022 o paciente realizou histerectomia total abdominal com salpingectomia bilateral, preservando os ovários. Em 2026, a creatinina está em 0,7 mg/dL e não há alergias, permitindo a realização da RM de pelve com contraste em 2026-11-24 para investigar dor pélvica crônica.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Útero em anteversoflexão, de dimensões normais, com miométrio de sinal homogêneo e endométrio fino.",
+      "fato": "Histerectomia total abdominal com salpingectomia bilateral, ovários preservados.",
+      "doc": "doc1",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 16.4,
+    "avisos": 9.3
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 558,
+      "completion_tokens": 1908,
+      "total_tokens": 2466,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1662,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 829,
+      "completion_tokens": 608,
+      "total_tokens": 1437,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 505,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Histerectomia total abdominal com salpingectomia bilateral, ovários preservados.\",\n      \"doc\": \"doc1\",\n      \"data\": \"2022-03-18\"\n    },\n    {\n      \"fato\": \"Creatinina 0,7 mg/dL.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Nega alergias.\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-12\"\n    }\n  ],\n  \"resumo\": \"Em 2022 o paciente realizou histerectomia total abdominal com salpingectomia bilateral, preservando os ovários. Em 2026, a creatinina está em 0,7 mg/dL e não há alergias, permitindo a realização da RM de pelve com contraste em 2026-11-24 para investigar dor pélvica crônica.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Útero em anteversoflexão, de dimensões normais, com miométrio de sinal homogêneo e endométrio fino.\",\n      \"fato\": \"Histerectomia total abdominal com salpingectomia bilateral, ovários preservados.\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

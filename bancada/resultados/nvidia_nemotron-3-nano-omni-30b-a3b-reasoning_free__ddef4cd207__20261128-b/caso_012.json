@@ -1,0 +1,96 @@
+{
+  "caso": "caso_012",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Creatinina 2,4 mg/dL e taxa de filtração glomerular estimada de 26 mL/min/1,73 m²",
+      "doc": "doc1",
+      "data": "2026-10-20"
+    },
+    {
+      "fato": "Nega alergias",
+      "doc": "doc2",
+      "data": "2026-11-25"
+    },
+    {
+      "fato": "Dor em fossa ilíaca esquerda e febre há 3 dias",
+      "doc": "doc2",
+      "data": "2026-11-25"
+    }
+  ],
+  "resumo": "O paciente apresenta dor em fossa ilíaca esquerda e febre de 3 dias, com leucocitose, suspeita de diverticulite aguda, e nega alergias. Possui doença renal crônica com creatinina de 2,4 mg/dL e taxa de filtração glomerular de 26 mL/min/1,73 m², registrada em 18/10/2026.",
+  "avisos": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.",
+      "fato": "Creatinina 2,4 mg/dL e taxa de filtração glomerular estimada de 26 mL/min/1,73 m²",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 16.2,
+    "avisos": 13.6
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 552,
+      "completion_tokens": 2051,
+      "total_tokens": 2603,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1776,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 867,
+      "completion_tokens": 1436,
+      "total_tokens": 2303,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1321,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Creatinina 2,4 mg/dL e taxa de filtração glomerular estimada de 26 mL/min/1,73 m²\",\n      \"doc\": \"doc1\",\n      \"data\": \"2026-10-20\"\n    },\n    {\n      \"fato\": \"Nega alergias\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-25\"\n    },\n    {\n      \"fato\": \"Dor em fossa ilíaca esquerda e febre há 3 dias\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-25\"\n    }\n  ],\n  \"resumo\": \"O paciente apresenta dor em fossa ilíaca esquerda e febre de 3 dias, com leucocitose, suspeita de diverticulite aguda, e nega alergias. Possui doença renal crônica com creatinina de 2,4 mg/dL e taxa de filtração glomerular de 26 mL/min/1,73 m², registrada em 18/10/2026.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"contraste_sem_registro\",\n      \"trecho_rascunho\": \"TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\",\n      \"fato\": \"Creatinina 2,4 mg/dL e taxa de filtração glomerular estimada de 26 mL/min/1,73 m²\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}
