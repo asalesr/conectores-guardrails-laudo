@@ -62,5 +62,8 @@ surgir a primeira dependência.
   rota por nó DICOM para os anteriores (PMID 33937854), Resolução CFM nº
   2.454/2026 como peça da Fase 0, e os modelos candidatos da bancada
   (Gemma 4 de 26B e Qwen 3.8 de 27B, nomes a conferir no catálogo).
+  A exportação completa é a do celular (extraido_celular/_chat.txt, desde
+  05/05/2026); a do WhatsApp Web vem cortada. As fotos do zip não foram
+  abertas porque podem conter imagem de exame.
 - O gancho do GitHub trata ".env.exemplo" como arquivo de segredo; por isso
   o modelo de configuração se chama ".env.example".
