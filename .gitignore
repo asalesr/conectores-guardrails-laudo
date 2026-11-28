@@ -6,6 +6,9 @@
 # Contexto vindo da conversa: cita colegas pelo nome; fica só neste computador
 HANDOFF_IA_local_guardrails.md
 
+# Referências e conversa exportada do grupo: têm nomes e telefones de terceiros
+referencias/
+
 # Tráfego capturado (pode conter dados de paciente e tokens de sessão)
 *.har
 
