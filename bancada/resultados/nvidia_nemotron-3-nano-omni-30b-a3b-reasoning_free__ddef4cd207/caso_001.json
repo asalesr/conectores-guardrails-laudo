@@ -1,0 +1,101 @@
+{
+  "caso": "caso_001",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Colecistectomia videolaparoscópica eletiva",
+      "doc": "doc1",
+      "data": "2019-08-22"
+    },
+    {
+      "fato": "Creatinina 0,8 mg/dL (05/11/2026)",
+      "doc": "doc2",
+      "data": "2026-11-10"
+    },
+    {
+      "fato": "Nega alergias",
+      "doc": "doc2",
+      "data": "2026-11-10"
+    },
+    {
+      "fato": "Dor em flanco esquerdo há 3 semanas",
+      "doc": "doc2",
+      "data": "2026-11-10"
+    }
+  ],
+  "resumo": "O paciente fez colecistectomia videolaparoscópica eletiva em 22/08/2019. Em 10/11/2026, queixa dor em flanco esquerdo há 3 semanas, com creatinina 0,8 mg/dL e nega alergias. O TC de abdome total com contraste foi realizado em 18/11/2026.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Vesícula biliar normodistendida",
+      "fato": "Paciente possui colecistectomia videolaparoscópica eletiva (removal da vesícula biliar) conforme documento doc1",
+      "doc": "doc1",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 22.0,
+    "avisos": 6.4
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 545,
+      "completion_tokens": 2860,
+      "total_tokens": 3405,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2555,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 934,
+      "completion_tokens": 540,
+      "total_tokens": 1474,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 446,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Colecistectomia videolaparoscópica eletiva\",\n      \"doc\": \"doc1\",\n      \"data\": \"2019-08-22\"\n    },\n    {\n      \"fato\": \"Creatinina 0,8 mg/dL (05/11/2026)\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-10\"\n    },\n    {\n      \"fato\": \"Nega alergias\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-10\"\n    },\n    {\n      \"fato\": \"Dor em flanco esquerdo há 3 semanas\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-10\"\n    }\n  ],\n  \"resumo\": \"O paciente fez colecistectomia videolaparoscópica eletiva em 22/08/2019. Em 10/11/2026, queixa dor em flanco esquerdo há 3 semanas, com creatinina 0,8 mg/dL e nega alergias. O TC de abdome total com contraste foi realizado em 18/11/2026.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Vesícula biliar normodistendida\",\n      \"fato\": \"Paciente possui colecistectomia videolaparoscópica eletiva (removal da vesícula biliar) conforme documento doc1\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

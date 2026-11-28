@@ -1,0 +1,108 @@
+{
+  "caso": "caso_004",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Alergia ao contraste iodado",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    },
+    {
+      "fato": "TC de tórax com contraste iodado",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL",
+      "doc": "doc2",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Perda de 6 kg em 4 meses, com hiporexia",
+      "doc": "doc2",
+      "data": "2026-11-15"
+    }
+  ],
+  "resumo": "O paciente tem alergia documentada ao contraste iodado e realizou TC de tórax com contraste em 2024. Em novembro de 2026, sua creatinina está em 0,9 mg/dL e houve perda de 6 kg em 4 meses.",
+  "avisos": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Exame sem alterações significativas.",
+      "fato": "O rascunho não menciona exames anteriores para comparação, apesar de existirem exames prévios (TC de tórax com contraste e laudos de creatinina e peso).",
+      "doc": "doc1",
+      "nivel": 2
+    },
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.",
+      "fato": "O exame utilizou contraste iodado, e o paciente tem alergia documentada ao contraste iodado (doc1).",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 33.4,
+    "avisos": 18.1
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 547,
+      "completion_tokens": 2230,
+      "total_tokens": 2777,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1968,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 866,
+      "completion_tokens": 1593,
+      "total_tokens": 2459,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1394,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Alergia ao contraste iodado\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    },\n    {\n      \"fato\": \"TC de tórax com contraste iodado\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-15\"\n    },\n    {\n      \"fato\": \"Perda de 6 kg em 4 meses, com hiporexia\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-15\"\n    }\n  ],\n  \"resumo\": \"O paciente tem alergia documentada ao contraste iodado e realizou TC de tórax com contraste em 2024. Em novembro de 2026, sua creatinina está em 0,9 mg/dL e houve perda de 6 kg em 4 meses.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"anteriores_negados\",\n      \"trecho_rascunho\": \"Exame sem alterações significativas.\",\n      \"fato\": \"O rascunho não menciona exames anteriores para comparação, apesar de existirem exames prévios (TC de tórax com contraste e laudos de creatinina e peso).\",\n      \"doc\": \"doc1\"\n    },\n    {\n      \"guardrail\": \"contraste_sem_registro\",\n      \"trecho_rascunho\": \"TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\",\n      \"fato\": \"O exame utilizou contraste iodado, e o paciente tem alergia documentada ao contraste iodado (doc1).\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

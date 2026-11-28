@@ -1,0 +1,99 @@
+{
+  "caso": "caso_005",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "0226098741",
+  "documentos_usados": [
+    "doc1",
+    "doc2",
+    "doc3"
+  ],
+  "fatos": [
+    {
+      "fato": "Colecistectomia videolaparoscópica eletiva em 2015-02-03",
+      "doc": "descricao_cirurgica",
+      "data": "2015-02-03"
+    },
+    {
+      "fato": "Status pós-colecistectomia em 2025-10-08",
+      "doc": "laudo_anterior",
+      "data": "2025-10-08"
+    },
+    {
+      "fato": "Cisto cortical simples no terço superior do rim esquerdo medindo 2,0 cm em 2025-10-08",
+      "doc": "laudo_anterior",
+      "data": "2025-10-08"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL em 2026-11-12",
+      "doc": "evolucao",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Nega alergias em 2026-11-12",
+      "doc": "evolucao",
+      "data": "2026-11-12"
+    }
+  ],
+  "resumo": "O paciente foi submetido à colecistectomia videolaparoscópica em 2015-02-03. Em 2025-10-08, a TC de abdome mostrou cisto cortical de 2,0 cm no terço superior do rim esquerdo, sem alterações nos demais órgãos. Em 2026-11-12, a evolução revelou creatinina 0,9 mg/dL e nega alergias, indicando controle assintomático do cisto renal. O exame atual em 2026-11-23 será realizado para monitorar o cisto.",
+  "avisos": [],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 28.5,
+    "avisos": 7.3
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 506,
+      "completion_tokens": 2914,
+      "total_tokens": 3420,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2442,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 1041,
+      "completion_tokens": 493,
+      "total_tokens": 1534,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 483,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Colecistectomia videolaparoscópica eletiva em 2015-02-03\",\n      \"doc\": \"descricao_cirurgica\",\n      \"data\": \"2015-02-03\"\n    },\n    {\n      \"fato\": \"Status pós-colecistectomia em 2025-10-08\",\n      \"doc\": \"laudo_anterior\",\n      \"data\": \"2025-10-08\"\n    },\n    {\n      \"fato\": \"Cisto cortical simples no terço superior do rim esquerdo medindo 2,0 cm em 2025-10-08\",\n      \"doc\": \"laudo_anterior\",\n      \"data\": \"2025-10-08\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL em 2026-11-12\",\n      \"doc\": \"evolucao\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Nega alergias em 2026-11-12\",\n      \"doc\": \"evolucao\",\n      \"data\": \"2026-11-12\"\n    }\n  ],\n  \"resumo\": \"O paciente foi submetido à colecistectomia videolaparoscópica em 2015-02-03. Em 2025-10-08, a TC de abdome mostrou cisto cortical de 2,0 cm no terço superior do rim esquerdo, sem alterações nos demais órgãos. Em 2026-11-12, a evolução revelou creatinina 0,9 mg/dL e nega alergias, indicando controle assintomático do cisto renal. O exame atual em 2026-11-23 será realizado para monitorar o cisto.\"\n}",
+    "avisos": "{\n  \"avisos\": []\n}"
+  }
+}

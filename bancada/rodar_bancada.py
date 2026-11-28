@@ -38,17 +38,24 @@ def ler(caminho):
     return json.loads(Path(caminho).read_text(encoding="utf-8"))
 
 
+ESPERAS_SE_OCUPADO = (15, 30, 60, 120)  # segundos; fila cheia (429) ou serviço indisponível (503)
+
+
 def enviar(url, corpo, timeout, chave):
     cabecalhos = {"Content-Type": "application/json"}
     if chave:
         cabecalhos["Authorization"] = f"Bearer {chave}"
-    requisicao = urllib.request.Request(
-        url.rstrip("/") + "/chat/completions",
-        data=json.dumps(corpo).encode("utf-8"),
-        headers=cabecalhos,
-    )
-    with urllib.request.urlopen(requisicao, timeout=timeout) as resposta:
-        return json.load(resposta)
+    dados = json.dumps(corpo).encode("utf-8")
+    for espera in (*ESPERAS_SE_OCUPADO, None):
+        requisicao = urllib.request.Request(url.rstrip("/") + "/chat/completions", data=dados, headers=cabecalhos)
+        try:
+            with urllib.request.urlopen(requisicao, timeout=timeout) as resposta:
+                return json.load(resposta)
+        except urllib.error.HTTPError as erro:
+            if erro.code not in (429, 503) or espera is None:
+                raise
+            print(f"(servidor ocupado, aguardando {espera} s)", end=" ", flush=True)
+            time.sleep(espera)
 
 
 def chamar_modelo(url, modelo, prompt, timeout, chave=None):
@@ -176,14 +183,15 @@ def main():
         if "FICTÍCIO" not in caso.get("marca", ""):
             sys.exit(f'PARADO: {arquivo.name} não traz a marca "FICTÍCIO". A bancada só roda casos fictícios.')
 
-    pasta_saida = BANCADA / "resultados" / re.sub(r'[\\/:*?"<>|]', "_", args.modelo)
-    pasta_saida.mkdir(parents=True, exist_ok=True)
+    # Uma pasta por modelo e por versão de prompt: mudar o prompt não apaga a rodada anterior.
+    pasta_saida = BANCADA / "resultados" / (re.sub(r'[\\/:*?"<>|]', "_", args.modelo) + "__" + versao_prompts)
     print(f"Servidor: {servidor} ({'externo, só casos fictícios' if externo else 'local'}) | prompts {versao_prompts}")
 
     for numero, caso in enumerate(casos, 1):
         print(f"[{numero}/{len(casos)}] {caso['id']} ...", end=" ", flush=True)
         resultado = rodar_caso(caso, catalogo, prompts, args.url, args.modelo, args.timeout,
                                chave, versao_prompts)
+        pasta_saida.mkdir(parents=True, exist_ok=True)  # só cria a pasta quando há resultado para gravar
         (pasta_saida / f"{caso['id']}.json").write_text(
             json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
         tempo = resultado["segundos"]["resumo"] + resultado["segundos"]["avisos"]

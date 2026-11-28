@@ -28,6 +28,7 @@ def ler(caminho):
 def avaliar_modelo(pasta, gabaritos, casos):
     m = {"modelo": pasta.name, "casos": 0, "acertos": 0, "erros_que_passaram": 0, "falsos_alertas": 0,
          "controles": 0, "controles_com_aviso": 0, "fatos": 0, "fatos_com_fonte_certa": 0,
+         "fatos_com_documento_inexistente": 0, "fatos_com_data_diferente": 0,
          "falhas_de_formato": 0, "segundos": 0.0}
     detalhes = []
     for caso_id, gabarito in sorted(gabaritos.items()):
@@ -49,7 +50,11 @@ def avaliar_modelo(pasta, gabaritos, casos):
         datas = {d["id"]: d["data"] for d in casos[caso_id]["documentos"]}
         for fato in resultado["fatos"]:
             m["fatos"] += 1
-            if isinstance(fato, dict) and fato.get("doc") in datas and datas[fato["doc"]] == fato.get("data"):
+            if not isinstance(fato, dict) or fato.get("doc") not in datas:
+                m["fatos_com_documento_inexistente"] += 1
+            elif datas[fato["doc"]] != fato.get("data"):
+                m["fatos_com_data_diferente"] += 1
+            else:
                 m["fatos_com_fonte_certa"] += 1
         m["falhas_de_formato"] += sum(resultado["falha_formato"].values())
         m["segundos"] += sum(resultado["segundos"].values())
@@ -82,7 +87,8 @@ def main():
         print(f"  Erros plantados detectados: {m['acertos']} de {m['acertos'] + m['erros_que_passaram']} ({m['deteccao_pct']}%)")
         print(f"  Falsos alertas: {m['falsos_alertas']}")
         print(f"  Casos de controle com aviso: {m['controles_com_aviso']} de {m['controles']}")
-        print(f"  Fatos do resumo com fonte e data corretas: {m['fatos_com_fonte_certa']} de {m['fatos']}")
+        print(f"  Fatos do resumo com fonte e data corretas: {m['fatos_com_fonte_certa']} de {m['fatos']}"
+              f" (documento inexistente: {m['fatos_com_documento_inexistente']}; data diferente da do documento: {m['fatos_com_data_diferente']})")
         print(f"  Respostas fora do formato: {m['falhas_de_formato']}")
         print(f"  Tempo médio por caso: {m['segundos_por_caso']} s")
         print("\n".join(detalhes) if detalhes else "  Sem divergências em relação ao gabarito.")

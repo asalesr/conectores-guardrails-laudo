@@ -43,9 +43,18 @@ surgir a primeira dependência.
   RIS propriamente dito. Os laudos têm backup incremental no "superdell".
   A rota do conector de laudos ainda não foi definida.
 - Mac Pro 2019: é da UDI e fica no HUCFF; não está disponível fora de lá.
-- PENDENTE (25/11/2026): máquina da bancada da Fase 1. O Anderson descartou
-  o PC de casa e pediu para ser lembrado de decidir. Nada instalado até lá;
-  lembrá-lo quando o assunto em andamento terminar.
+- Bancada da Fase 1 (decidido em 28/11/2026): primeira passada pelo
+  OpenRouter, só com casos fictícios e preferência por custo zero (variantes
+  ":free"; conta sem créditos). A chave fica na variável de ambiente do
+  Windows LLM_API_KEY, no escopo do usuário; nunca pedir nem exibir o valor.
+  Nada foi instalado no PC de casa. A máquina para modelo local e a medida de
+  velocidade continuam em aberto.
+- Estado da bancada em 28/11/2026: 5 casos-piloto ainda sem validação médica
+  do Anderson. Uma rodada com modelo gratuito de 30B detectou 5 de 5 erros
+  plantados; em duas rodadas iguais o resultado variou (um falso alerta em
+  uma delas), então cada modelo precisa de rodadas repetidas. As filas
+  gratuitas do Gemma 4 recusaram por excesso de uso; o Qwen 3.8 de 27B não
+  tem variante gratuita.
 - Bancada: casos de TC e RM de abdome e pelve. O Claude redige, o Anderson
   valida o conteúdo médico antes de valer como gabarito.
 - GitHub automático: autorizado, repositório privado. O handoff e os

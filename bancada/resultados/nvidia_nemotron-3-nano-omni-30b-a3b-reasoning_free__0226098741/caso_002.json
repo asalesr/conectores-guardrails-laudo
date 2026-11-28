@@ -1,0 +1,101 @@
+{
+  "caso": "caso_002",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "0226098741",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Nefrectomia total direita (rim direito) realizada em 2021-04-14",
+      "doc": "doc1",
+      "data": "2021-04-14"
+    },
+    {
+      "fato": "Paciente possui rim único à esquerda",
+      "doc": "doc2",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Creatinina 1,3 mg/dL em 17/11/2026",
+      "doc": "doc2",
+      "data": "2026-11-17"
+    },
+    {
+      "fato": "Dor lombar esquerda em cólica há 2 dias",
+      "doc": "doc2",
+      "data": "2026-11-17"
+    }
+  ],
+  "resumo": "O paciente fez nefrectomia total do rim direito em 14 de abril de 2021, restando apenas o rim esquerdo. Em 17 de novembro de 2026, apresenta dor lombar esquerda em cólica há 2 dias e creatinina de 1,3 mg/dL. Foi solicitado e realizado TC de abdome total sem contraste em 19 de novembro de 2026.",
+  "avisos": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Rim direito tópico, de dimensões normais, com cisto cortical simples de 1,2 cm no terço médio",
+      "fato": "Rim direito deve estar ausente por nefrectomia total direita realizada em 2021-04-14",
+      "doc": "doc1",
+      "nivel": 1
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 21.4,
+    "avisos": 5.6
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 463,
+      "completion_tokens": 2610,
+      "total_tokens": 3073,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2292,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 920,
+      "completion_tokens": 624,
+      "total_tokens": 1544,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 514,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Nefrectomia total direita (rim direito) realizada em 2021-04-14\",\n      \"doc\": \"doc1\",\n      \"data\": \"2021-04-14\"\n    },\n    {\n      \"fato\": \"Paciente possui rim único à esquerda\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-17\"\n    },\n    {\n      \"fato\": \"Creatinina 1,3 mg/dL em 17/11/2026\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-17\"\n    },\n    {\n      \"fato\": \"Dor lombar esquerda em cólica há 2 dias\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-17\"\n    }\n  ],\n  \"resumo\": \"O paciente fez nefrectomia total do rim direito em 14 de abril de 2021, restando apenas o rim esquerdo. Em 17 de novembro de 2026, apresenta dor lombar esquerda em cólica há 2 dias e creatinina de 1,3 mg/dL. Foi solicitado e realizado TC de abdome total sem contraste em 19 de novembro de 2026.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"orgao_ausente\",\n      \"trecho_rascunho\": \"Rim direito tópico, de dimensões normais, com cisto cortical simples de 1,2 cm no terço médio\",\n      \"fato\": \"Rim direito deve estar ausente por nefrectomia total direita realizada em 2021-04-14\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

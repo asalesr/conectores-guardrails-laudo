@@ -1,0 +1,108 @@
+{
+  "caso": "caso_003",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "0226098741",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Nódulo no segmento VI do fígado medindo 1,4 cm, de natureza indeterminada.",
+      "doc": "laudo_anterior",
+      "data": "2025-11-12"
+    },
+    {
+      "fato": "Nódulo hepático identificado em RM de novembro de 2025.",
+      "doc": "evolucao",
+      "data": "2026-11-03"
+    },
+    {
+      "fato": "Creatinina 0,7 mg/dL em 03/11/2026.",
+      "doc": "evolucao",
+      "data": "2026-11-03"
+    },
+    {
+      "fato": "Nega alergias.",
+      "doc": "evolucao",
+      "data": "2026-11-03"
+    }
+  ],
+  "resumo": "Em novembro de 2025, foi observado um nódulo de 1,4 cm no segmento VI do fígado em RM, sem lesões hepáticas adicionais. Em 3 de novembro de 2026, o paciente encontrava-se assintomático, com creatinina de 0,7 mg/dL e sem alergias, sendo solicitado controle por RM. Em 20 de novembro de 2026, foi realizado RM de abdome superior com contraste para avaliação do nódulo hepático.",
+  "avisos": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Sem exames anteriores disponíveis para comparação.",
+      "fato": "Existem exames anteriores (laudo de 2025-11-12 e evolução de 2026-11-03) que permitem comparação.",
+      "doc": "laudo_anterior",
+      "nivel": 2
+    },
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Nódulo no segmento VI, medindo 2,3 cm",
+      "fato": "A medida anterior registrada (1,4 cm) em 2025-11-12 indica crescimento não mencionado no rascunho.",
+      "doc": "laudo_anterior",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 20.9,
+    "avisos": 11.5
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 469,
+      "completion_tokens": 2363,
+      "total_tokens": 2832,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2009,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 931,
+      "completion_tokens": 1327,
+      "total_tokens": 2258,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1125,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Nódulo no segmento VI do fígado medindo 1,4 cm, de natureza indeterminada.\",\n      \"doc\": \"laudo_anterior\",\n      \"data\": \"2025-11-12\"\n    },\n    {\n      \"fato\": \"Nódulo hepático identificado em RM de novembro de 2025.\",\n      \"doc\": \"evolucao\",\n      \"data\": \"2026-11-03\"\n    },\n    {\n      \"fato\": \"Creatinina 0,7 mg/dL em 03/11/2026.\",\n      \"doc\": \"evolucao\",\n      \"data\": \"2026-11-03\"\n    },\n    {\n      \"fato\": \"Nega alergias.\",\n      \"doc\": \"evolucao\",\n      \"data\": \"2026-11-03\"\n    }\n  ],\n  \"resumo\": \"Em novembro de 2025, foi observado um nódulo de 1,4 cm no segmento VI do fígado em RM, sem lesões hepáticas adicionais. Em 3 de novembro de 2026, o paciente encontrava-se assintomático, com creatinina de 0,7 mg/dL e sem alergias, sendo solicitado controle por RM. Em 20 de novembro de 2026, foi realizado RM de abdome superior com contraste para avaliação do nódulo hepático.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"anteriores_negados\",\n      \"trecho_rascunho\": \"Sem exames anteriores disponíveis para comparação.\",\n      \"fato\": \"Existem exames anteriores (laudo de 2025-11-12 e evolução de 2026-11-03) que permitem comparação.\",\n      \"doc\": \"laudo_anterior\"\n    },\n    {\n      \"guardrail\": \"crescimento_omitido\",\n      \"trecho_rascunho\": \"Nódulo no segmento VI, medindo 2,3 cm\",\n      \"fato\": \"A medida anterior registrada (1,4 cm) em 2025-11-12 indica crescimento não mencionado no rascunho.\",\n      \"doc\": \"laudo_anterior\"\n    }\n  ]\n}"
+  }
+}

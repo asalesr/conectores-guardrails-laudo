@@ -1,0 +1,108 @@
+{
+  "caso": "caso_003",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Nódulo no segmento VI do fígado medindo 1,4 cm, de natureza indeterminada.",
+      "doc": "doc1",
+      "data": "2025-11-12"
+    },
+    {
+      "fato": "Nódulo hepático identificado em RM de novembro de 2025.",
+      "doc": "doc2",
+      "data": "2026-11-03"
+    },
+    {
+      "fato": "Creatinina 0,7 mg/dL.",
+      "doc": "doc2",
+      "data": "2026-11-03"
+    },
+    {
+      "fato": "Nega alergias.",
+      "doc": "doc2",
+      "data": "2026-11-03"
+    }
+  ],
+  "resumo": "Em 12 de novembro de 2025, a RM identificou um nódulo de 1,4 cm no segmento VI do fígado, de natureza indeterminada. Em 3 de novembro de 2026, o paciente encontrava-se assintomático, com creatinina de 0,7 mg/dL e sem alergias, e solicitou novo exame de controle. A RM de 20 de novembro de 2026 tem como objetivo avaliar a evolução desse nódulo hepático.",
+  "avisos": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Sem exames anteriores disponíveis para comparação.",
+      "fato": "Existem exames anteriores disponíveis para comparação (doc1, doc2).",
+      "doc": "doc1",
+      "nivel": 2
+    },
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Nódulo no segmento VI, medindo 2,3 cm",
+      "fato": "A lesão tinha medida de 1,4 cm em laudo anterior (doc1).",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 30.1,
+    "avisos": 12.9
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 548,
+      "completion_tokens": 2077,
+      "total_tokens": 2625,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1766,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 910,
+      "completion_tokens": 1530,
+      "total_tokens": 2440,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1371,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\"fato\": \"Nódulo no segmento VI do fígado medindo 1,4 cm, de natureza indeterminada.\", \"doc\": \"doc1\", \"data\": \"2025-11-12\"},\n    {\"fato\": \"Nódulo hepático identificado em RM de novembro de 2025.\", \"doc\": \"doc2\", \"data\": \"2026-11-03\"},\n    {\"fato\": \"Creatinina 0,7 mg/dL.\", \"doc\": \"doc2\", \"data\": \"2026-11-03\"},\n    {\"fato\": \"Nega alergias.\", \"doc\": \"doc2\", \"data\": \"2026-11-03\"}\n  ],\n  \"resumo\": \"Em 12 de novembro de 2025, a RM identificou um nódulo de 1,4 cm no segmento VI do fígado, de natureza indeterminada. Em 3 de novembro de 2026, o paciente encontrava-se assintomático, com creatinina de 0,7 mg/dL e sem alergias, e solicitou novo exame de controle. A RM de 20 de novembro de 2026 tem como objetivo avaliar a evolução desse nódulo hepático.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"anteriores_negados\",\n      \"trecho_rascunho\": \"Sem exames anteriores disponíveis para comparação.\",\n      \"fato\": \"Existem exames anteriores disponíveis para comparação (doc1, doc2).\",\n      \"doc\": \"doc1\"\n    },\n    {\n      \"guardrail\": \"crescimento_omitido\",\n      \"trecho_rascunho\": \"Nódulo no segmento VI, medindo 2,3 cm\",\n      \"fato\": \"A lesão tinha medida de 1,4 cm em laudo anterior (doc1).\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}

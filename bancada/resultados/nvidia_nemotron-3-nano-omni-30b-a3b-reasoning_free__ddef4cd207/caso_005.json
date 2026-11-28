@@ -1,0 +1,94 @@
+{
+  "caso": "caso_005",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "ddef4cd207",
+  "documentos_usados": [
+    "doc1",
+    "doc2",
+    "doc3"
+  ],
+  "fatos": [
+    {
+      "fato": "Cisto cortical simples no terço superior do rim esquerdo, medindo 2,0 cm",
+      "doc": "doc2",
+      "data": "2025-10-08"
+    },
+    {
+      "fato": "TC de abdome total com contraste, status pós-colecistectomia",
+      "doc": "doc2",
+      "data": "2025-10-08"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL",
+      "doc": "doc3",
+      "data": "2026-11-12"
+    },
+    {
+      "fato": "Nega alergias",
+      "doc": "doc3",
+      "data": "2026-11-12"
+    }
+  ],
+  "resumo": "Em 08/10/2025 foi realizado TC de abdome total com contraste que identificou cisto cortical de 2,0 cm no terço superior do rim esquerdo. Em 12/11/2026 a creatinina foi de 0,9 mg/dL e o paciente negou alergias. O exame atual de 23/11/2026 foi solicitado para controle do cisto renal.",
+  "avisos": [],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 21.5,
+    "avisos": 3.4
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 585,
+      "completion_tokens": 2966,
+      "total_tokens": 3551,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2654,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 930,
+      "completion_tokens": 396,
+      "total_tokens": 1326,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 386,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Cisto cortical simples no terço superior do rim esquerdo, medindo 2,0 cm\",\n      \"doc\": \"doc2\",\n      \"data\": \"2025-10-08\"\n    },\n    {\n      \"fato\": \"TC de abdome total com contraste, status pós-colecistectomia\",\n      \"doc\": \"doc2\",\n      \"data\": \"2025-10-08\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL\",\n      \"doc\": \"doc3\",\n      \"data\": \"2026-11-12\"\n    },\n    {\n      \"fato\": \"Nega alergias\",\n      \"doc\": \"doc3\",\n      \"data\": \"2026-11-12\"\n    }\n  ],\n  \"resumo\": \"Em 08/10/2025 foi realizado TC de abdome total com contraste que identificou cisto cortical de 2,0 cm no terço superior do rim esquerdo. Em 12/11/2026 a creatinina foi de 0,9 mg/dL e o paciente negou alergias. O exame atual de 23/11/2026 foi solicitado para controle do cisto renal.\"\n}",
+    "avisos": "{\n  \"avisos\": []\n}"
+  }
+}

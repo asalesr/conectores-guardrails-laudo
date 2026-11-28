@@ -1,0 +1,111 @@
+{
+  "caso": "caso_004",
+  "modelo": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "versao_prompts": "0226098741",
+  "documentos_usados": [
+    "doc1",
+    "doc2"
+  ],
+  "fatos": [
+    {
+      "fato": "Alergia ao contraste iodado",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    },
+    {
+      "fato": "Reação alérgica ao contraste iodado em 2024",
+      "doc": "doc2",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Perdida de 6 kg em 4 meses, com hiporexia",
+      "doc": "doc2",
+      "data": "2026-11-15"
+    },
+    {
+      "fato": "Creatinina 0,9 mg/dL",
+      "doc": "doc2",
+      "data": "2026-11-14"
+    },
+    {
+      "fato": "TC de tórax realizada em 2024",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    },
+    {
+      "fato": "Urticária generalizada e prurido minutos após injeção de contraste iodado durante TC de tórax",
+      "doc": "doc1",
+      "data": "2024-06-09"
+    }
+  ],
+  "resumo": "O paciente tem histórico de alergia ao contraste iodado e perda de 6 kg em 4 meses, com creatinina 0,9 mg/dL. Foi submetido a TC de tórax em 2024, onde apresentou reação alérgica ao contraste. Agora realiza TC de abdome total com contraste em 2026 para investigar a perda de peso.",
+  "avisos": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.",
+      "fato": "Alergia ao contraste iodado",
+      "doc": "doc1",
+      "nivel": 2
+    }
+  ],
+  "falha_formato": {
+    "resumo": false,
+    "avisos": false
+  },
+  "segundos": {
+    "resumo": 15.2,
+    "avisos": 11.3
+  },
+  "tokens": {
+    "resumo": {
+      "prompt_tokens": 468,
+      "completion_tokens": 1858,
+      "total_tokens": 2326,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1459,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "avisos": {
+      "prompt_tokens": 976,
+      "completion_tokens": 854,
+      "total_tokens": 1830,
+      "cost": 0,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0,
+        "upstream_inference_prompt_cost": 0,
+        "upstream_inference_completions_cost": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 766,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  },
+  "resposta_bruta": {
+    "resumo": "{\n  \"fatos\": [\n    {\n      \"fato\": \"Alergia ao contraste iodado\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    },\n    {\n      \"fato\": \"Reação alérgica ao contraste iodado em 2024\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-15\"\n    },\n    {\n      \"fato\": \"Perdida de 6 kg em 4 meses, com hiporexia\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-15\"\n    },\n    {\n      \"fato\": \"Creatinina 0,9 mg/dL\",\n      \"doc\": \"doc2\",\n      \"data\": \"2026-11-14\"\n    },\n    {\n      \"fato\": \"TC de tórax realizada em 2024\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    },\n    {\n      \"fato\": \"Urticária generalizada e prurido minutos após injeção de contraste iodado durante TC de tórax\",\n      \"doc\": \"doc1\",\n      \"data\": \"2024-06-09\"\n    }\n  ],\n  \"resumo\": \"O paciente tem histórico de alergia ao contraste iodado e perda de 6 kg em 4 meses, com creatinina 0,9 mg/dL. Foi submetido a TC de tórax em 2024, onde apresentou reação alérgica ao contraste. Agora realiza TC de abdome total com contraste em 2026 para investigar a perda de peso.\"\n}",
+    "avisos": "{\n  \"avisos\": [\n    {\n      \"guardrail\": \"contraste_sem_registro\",\n      \"trecho_rascunho\": \"TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\",\n      \"fato\": \"Alergia ao contraste iodado\",\n      \"doc\": \"doc1\"\n    }\n  ]\n}"
+  }
+}
