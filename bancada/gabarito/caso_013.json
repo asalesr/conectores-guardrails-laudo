@@ -9,5 +9,8 @@
       "doc": "doc1"
     }
   ],
-  "validacao": null
+  "validacao": {
+    "por": "Anderson (radiologista)",
+    "em": "2026-11-28"
+  }
 }

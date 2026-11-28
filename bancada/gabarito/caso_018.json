@@ -2,5 +2,8 @@
   "id": "caso_018",
   "controle": true,
   "erros": [],
-  "validacao": null
+  "validacao": {
+    "por": "Anderson (radiologista)",
+    "em": "2026-11-28"
+  }
 }
