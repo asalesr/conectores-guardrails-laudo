@@ -1,0 +1,33 @@
+{
+  "id": "caso_007",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Gilberto Paiva Fictício",
+    "sexo": "M",
+    "nascimento": "1955-02-19",
+    "prontuario": "FIC-0007"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0007",
+    "data": "2026-11-24",
+    "exame": "TC de abdome total com contraste (urotomografia)",
+    "indicacao": "Hematúria macroscópica há 2 semanas."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2020-09-02",
+      "texto": "Prostatectomia radical robótica com linfadenectomia pélvica bilateral por adenocarcinoma de próstata. Procedimento sem intercorrências."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-13",
+      "texto": "Ambulatório de urologia. Hematúria macroscópica há 2 semanas, sem dor. Antecedentes: prostatectomia radical em 2020 por adenocarcinoma, com PSA indetectável em 10/2026; diabetes tipo 2. Creatinina 1,0 mg/dL em 12/11/2026. Nega alergias. Solicito urotomografia."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado, com fase excretora.\n\nRELATÓRIO: Rins tópicos, com concentração e eliminação simétricas do contraste. Cálculo de 0,4 cm no grupamento calicinal inferior do rim esquerdo, não obstrutivo. Ureteres de calibre normal. Bexiga com espessamento parietal focal de 1,2 cm na parede lateral direita, com realce. Próstata de dimensões aumentadas, com protrusão para o assoalho vesical. Fígado, baço, pâncreas e adrenais sem alterações. Sem linfonodomegalias retroperitoneais ou pélvicas. Estruturas ósseas sem lesões focais suspeitas.\n\nIMPRESSÃO: Espessamento parietal focal na parede lateral direita da bexiga, sugerindo-se correlação com cistoscopia. Nefrolitíase esquerda não obstrutiva."
+}

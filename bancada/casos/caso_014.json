@@ -1,0 +1,33 @@
+{
+  "id": "caso_014",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Otávio Rangel Fictício",
+    "sexo": "M",
+    "nascimento": "1960-01-30",
+    "prontuario": "FIC-0014"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0014",
+    "data": "2026-11-26",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Estadiamento de adenocarcinoma de cólon sigmoide."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "anatomopatologico",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-10-28",
+      "texto": "Biópsia de lesão vegetante do cólon sigmoide: adenocarcinoma moderadamente diferenciado."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-12",
+      "texto": "Ambulatório de oncologia. Adenocarcinoma de cólon sigmoide recém-diagnosticado. CEA 12 ng/mL. Creatinina 0,9 mg/dL em 10/11/2026. Nega alergias. Solicito TC de tórax e de abdome total para estadiamento."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Espessamento parietal concêntrico e irregular do cólon sigmoide, em extensão de 5,0 cm, com densificação da gordura pericólica. Sem sinais de obstrução intestinal. Rins sem hidronefrose. Bexiga de paredes regulares. Aorta de calibre normal.\n\nIMPRESSÃO: Lesão parietal do cólon sigmoide compatível com a neoplasia conhecida."
+}

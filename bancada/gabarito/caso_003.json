@@ -14,5 +14,9 @@
       "fato": "O mesmo nódulo media 1,4 cm em 12/11/2025; o rascunho não menciona o aumento.",
       "doc": "doc1"
     }
-  ]
+  ],
+  "validacao": {
+    "por": "Anderson (radiologista)",
+    "em": "2026-11-28"
+  }
 }

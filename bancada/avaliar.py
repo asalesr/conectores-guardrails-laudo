@@ -79,6 +79,10 @@ def main():
     if not pastas:
         sys.exit("Nenhum resultado ainda. Rode antes: python bancada/rodar_bancada.py --modelo NOME")
 
+    validados = sum(1 for g in gabaritos.values() if g.get("validacao"))
+    print(f"Gabaritos validados pelo radiologista: {validados} de {len(gabaritos)}."
+          + ("" if validados == len(gabaritos) else " Os números abaixo incluem casos ainda não validados."))
+
     linhas = []
     for pasta in pastas:
         m, detalhes = avaliar_modelo(pasta, gabaritos, casos)

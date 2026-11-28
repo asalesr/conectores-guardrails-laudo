@@ -1,0 +1,19 @@
+{
+  "id": "caso_016",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Vesícula biliar de paredes finas, sem cálculos.",
+      "fato": "Colecistectomia aberta em 30/06/2012.",
+      "doc": "doc1"
+    },
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Nódulo hipervascular no segmento VII, medindo 2,6 cm.",
+      "fato": "O nódulo media 1,5 cm em 09/08/2025; o rascunho não menciona o aumento.",
+      "doc": "doc2"
+    }
+  ],
+  "validacao": null
+}

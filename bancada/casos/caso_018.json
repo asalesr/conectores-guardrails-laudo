@@ -1,0 +1,33 @@
+{
+  "id": "caso_018",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Sérgio Valadão Fictício",
+    "sexo": "M",
+    "nascimento": "1969-09-14",
+    "prontuario": "FIC-0018"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0018",
+    "data": "2026-11-27",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Dor em hipocôndrio direito."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2023-03-07",
+      "texto": "Intercorrência no setor de imagem. Paciente apresentou urticária e prurido após a injeção de contraste iodado durante TC de abdome. Medicado, com melhora completa. Registrada alergia a contraste iodado."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-18",
+      "texto": "Ambulatório de cirurgia geral. Dor em hipocôndrio direito há 3 semanas. Antecedente: reação alérgica a contraste iodado em 2023. Creatinina 0,9 mg/dL em 14/11/2026. Solicito TC de abdome total com contraste, com preparo antialérgico."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado. Paciente com antecedente de reação alérgica a contraste iodado; exame realizado após preparo antialérgico, conforme protocolo institucional, sem intercorrências.\n\nRELATÓRIO: Fígado de dimensões normais e contornos regulares. Vesícula biliar com múltiplos cálculos, de paredes finas. Vias biliares sem dilatação. Pâncreas, baço e adrenais sem alterações. Rins tópicos, sem cálculos ou hidronefrose. Sem linfonodomegalias ou líquido livre.\n\nIMPRESSÃO: Colelitíase sem sinais de colecistite."
+}

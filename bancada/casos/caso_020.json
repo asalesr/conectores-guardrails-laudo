@@ -1,0 +1,26 @@
+{
+  "id": "caso_020",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Ulisses Prates Fictício",
+    "sexo": "M",
+    "nascimento": "2001-06-18",
+    "prontuario": "FIC-0020"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0020",
+    "data": "2026-11-27",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Dor em fossa ilíaca direita há 2 dias."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-27",
+      "texto": "Pronto atendimento. Dor em fossa ilíaca direita há 2 dias, com náuseas e febre baixa. Sem cirurgias prévias. Nunca realizou exames de imagem do abdome. Leucocitose. Creatinina 0,8 mg/dL em 27/11/2026. Nega alergias. Solicito TC de abdome total com contraste."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Sem exames anteriores para comparação. Apêndice cecal com calibre de 1,2 cm, paredes espessadas e realce, com densificação da gordura adjacente. Sem coleções ou pneumoperitônio. Fígado, vesícula biliar, pâncreas, baço, adrenais e rins sem alterações. Sem líquido livre.\n\nIMPRESSÃO: Sinais de apendicite aguda não complicada."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "caso_007",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Próstata de dimensões aumentadas, com protrusão para o assoalho vesical.",
+      "fato": "Prostatectomia radical em 02/09/2020.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

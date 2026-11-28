@@ -1,0 +1,33 @@
+{
+  "id": "caso_019",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Tânia Figueira Fictícia",
+    "sexo": "F",
+    "nascimento": "1973-02-26",
+    "prontuario": "FIC-0019"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0019",
+    "data": "2026-11-27",
+    "exame": "RM de abdome superior com contraste",
+    "indicacao": "Controle de nódulo hepático."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2025-09-20",
+      "texto": "RM de abdome superior com contraste. Nódulo no segmento II do fígado, medindo 1,1 cm, de natureza indeterminada. Demais segmentos sem lesões focais. Sugere-se controle evolutivo."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-10",
+      "texto": "Ambulatório de hepatologia. Controle de nódulo hepático identificado em 2025. Assintomática. Creatinina 0,7 mg/dL em 06/11/2026. Nega alergias. Solicito RM de controle."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de abdome superior, com sequências multiplanares ponderadas em T1 e T2, difusão e estudo dinâmico após a injeção endovenosa de gadolínio.\n\nRELATÓRIO: Exame comparado com a RM de abdome superior de 20/09/2025. Fígado de dimensões normais e contornos regulares. Nódulo no segmento II, medindo 1,9 cm (media 1,1 cm em 20/09/2025), com aumento das dimensões no intervalo. Demais segmentos sem lesões focais. Vesícula biliar, vias biliares, pâncreas, baço, adrenais e rins sem alterações.\n\nIMPRESSÃO: Nódulo no segmento II do fígado, com aumento das dimensões em relação a 20/09/2025 (de 1,1 cm para 1,9 cm), de natureza indeterminada."
+}

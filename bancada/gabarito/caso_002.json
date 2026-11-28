@@ -8,5 +8,9 @@
       "fato": "Nefrectomia total direita em 14/04/2021.",
       "doc": "doc1"
     }
-  ]
+  ],
+  "validacao": {
+    "por": "Anderson (radiologista)",
+    "em": "2026-11-28"
+  }
 }

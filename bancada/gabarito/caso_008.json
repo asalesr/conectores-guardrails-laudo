@@ -1,0 +1,13 @@
+{
+  "id": "caso_008",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Rins tópicos, de dimensões e contornos normais, sem cálculos ou hidronefrose.",
+      "fato": "Nefrectomia esquerda em 2018 (doadora renal); a paciente tem rim único à direita.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

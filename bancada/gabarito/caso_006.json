@@ -1,0 +1,13 @@
+{
+  "id": "caso_006",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "orgao_ausente",
+      "trecho_rascunho": "Útero em anteversoflexão, de dimensões normais, com miométrio de sinal homogêneo e endométrio fino.",
+      "fato": "Histerectomia total em 18/03/2022.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

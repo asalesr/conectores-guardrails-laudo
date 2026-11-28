@@ -16,10 +16,37 @@ def ler(caminho):
     return json.loads(Path(caminho).read_text(encoding="utf-8"))
 
 
+def conferir(caso, gabarito, codigos):
+    """Incoerências entre o caso e o gabarito que invalidariam a medida."""
+    problemas = []
+    if "FICTÍCIO" not in caso.get("marca", ""):
+        problemas.append("sem a marca FICTÍCIO")
+    if gabarito["controle"] != (not gabarito["erros"]):
+        problemas.append("campo 'controle' não combina com a lista de erros")
+    ids = {d["id"] for d in caso["documentos"]}
+    for erro in gabarito["erros"]:
+        if erro["guardrail"] not in codigos:
+            problemas.append(f"guardrail fora do catálogo: {erro['guardrail']}")
+        if erro["trecho_rascunho"] not in caso["rascunho_laudo"]:
+            problemas.append(f"trecho do gabarito não existe no rascunho: {erro['trecho_rascunho'][:50]}")
+        if erro["doc"] not in ids:
+            problemas.append(f"documento inexistente no gabarito: {erro['doc']}")
+    return problemas
+
+
 def main():
     catalogo = ler(BANCADA.parent / "guardrails" / "catalogo.json")
     niveis = {g["codigo"]: g["nivel"] for g in catalogo["guardrails"]}
+    pares = [(ler(a), ler(BANCADA / "gabarito" / a.name)) for a in sorted((BANCADA / "casos").glob("*.json"))]
+    falhas = [f"{c['id']}: {p}" for c, g in pares for p in conferir(c, g, niveis)]
+    if falhas:
+        raise SystemExit("PARADO: casos incoerentes com o gabarito:\n  " + "\n  ".join(falhas))
+    pendentes = [(c, g) for c, g in pares if not g.get("validacao")]
+    print(f"{len(pares)} casos coerentes com o gabarito; {len(pares) - len(pendentes)} já validados, {len(pendentes)} pendentes.")
+    mostrar = pendentes or pares
     partes = ["# Casos fictícios da bancada, para validação\n",
+              f"Este documento traz {len(mostrar)} de {len(pares)} casos"
+              + (": só os que ainda esperam a sua conferência.\n" if pendentes else ": todos já foram validados.\n"),
               "Todos os pacientes, datas e textos são inventados.\n",
               "**O rascunho do laudo está errado de propósito.** Você não está aprovando o laudo. "
               "Está conferindo se a prova foi bem montada, respondendo três perguntas por caso:\n",
@@ -27,8 +54,7 @@ def main():
               "2. Fora esse, o rascunho tem algum outro erro que eu não pretendia pôr?",
               "3. A história do paciente e o laudo parecem com o que aparece na prática?\n",
               "No caso de controle não há erro plantado: a pergunta 1 vira \"o rascunho está mesmo correto?\".\n"]
-    for arquivo in sorted((BANCADA / "casos").glob("*.json")):
-        caso, gabarito = ler(arquivo), ler(BANCADA / "gabarito" / arquivo.name)
+    for caso, gabarito in mostrar:
         p, e = caso["paciente"], caso["exame_atual"]
         partes.append(f"---\n\n## {caso['id']}{' (controle, sem erro)' if gabarito['controle'] else ''}\n")
         partes.append(f"**Paciente fictício:** {p['nome']}, sexo {p['sexo']}, nascimento {p['nascimento']}\n")

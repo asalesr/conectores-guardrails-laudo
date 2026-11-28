@@ -1,0 +1,33 @@
+{
+  "id": "caso_015",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Paulo Siqueira Fictício",
+    "sexo": "M",
+    "nascimento": "1958-03-11",
+    "prontuario": "FIC-0015"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0015",
+    "data": "2026-11-26",
+    "exame": "RM de pelve com contraste",
+    "indicacao": "Estadiamento local de adenocarcinoma de próstata."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "anatomopatologico",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-10-30",
+      "texto": "Biópsia de próstata: adenocarcinoma acinar, escore de Gleason 4+4=8 (grupo ISUP 4), presente em 8 de 12 fragmentos."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-13",
+      "texto": "Ambulatório de urologia. Adenocarcinoma de próstata recém-diagnosticado. PSA 28 ng/mL. Creatinina 1,0 mg/dL em 11/11/2026. Nega alergias. Solicito RM de pelve para estadiamento local."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de pelve, com sequências multiplanares ponderadas em T2, difusão e estudo dinâmico após a injeção endovenosa de gadolínio.\n\nRELATÓRIO: Próstata com volume estimado de 42 mL. Lesão na zona periférica posterolateral direita, do terço médio à base, medindo 2,1 cm, com hipossinal em T2, restrição à difusão e realce precoce. Bexiga de paredes regulares.\n\nIMPRESSÃO: Lesão na zona periférica direita da próstata compatível com a neoplasia conhecida."
+}

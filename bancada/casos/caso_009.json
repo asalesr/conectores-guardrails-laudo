@@ -1,0 +1,33 @@
+{
+  "id": "caso_009",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Ivo Sampaio Fictício",
+    "sexo": "M",
+    "nascimento": "1962-06-27",
+    "prontuario": "FIC-0009"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0009",
+    "data": "2026-11-25",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Dispepsia e empachamento."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2023-05-20",
+      "texto": "TC de abdome total com contraste. Cisto simples no segmento IV do fígado, medindo 1,9 cm. Divertículos cólicos sem sinais inflamatórios. Demais órgãos abdominais sem alterações."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-09",
+      "texto": "Ambulatório de gastroenterologia. Dispepsia e empachamento pós-prandial. Endoscopia digestiva alta de 08/2026 com gastrite leve. Antecedente: dislipidemia. Creatinina 0,9 mg/dL em 06/11/2026. Nega alergias. Solicito TC de abdome total."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Não há exames anteriores disponíveis para análise comparativa. Fígado de dimensões normais, com cisto simples de 1,9 cm no segmento IV. Vesícula biliar de paredes finas, sem cálculos. Pâncreas, baço e adrenais sem alterações. Rins tópicos, sem cálculos ou hidronefrose. Divertículos cólicos sem sinais inflamatórios. Sem linfonodomegalias ou líquido livre.\n\nIMPRESSÃO: Cisto hepático simples. Doença diverticular dos cólons sem sinais inflamatórios."
+}

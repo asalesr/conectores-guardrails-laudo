@@ -1,0 +1,13 @@
+{
+  "id": "caso_011",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Lesão cística na cauda do pâncreas, medindo 2,4 cm, sem componente sólido, com comunicação com o ducto pancreático principal.",
+      "fato": "A lesão media 1,2 cm em 02/10/2024 e 1,3 cm em 15/10/2025; o rascunho não menciona o aumento.",
+      "doc": "doc2"
+    }
+  ],
+  "validacao": null
+}

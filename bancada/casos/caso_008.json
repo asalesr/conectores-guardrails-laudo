@@ -1,0 +1,26 @@
+{
+  "id": "caso_008",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Helena Duarte Fictícia",
+    "sexo": "F",
+    "nascimento": "1949-12-01",
+    "prontuario": "FIC-0008"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0008",
+    "data": "2026-11-24",
+    "exame": "TC de abdome total sem contraste",
+    "indicacao": "Dor abdominal difusa e distensão há 1 mês."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-11",
+      "texto": "Ambulatório de nefrologia. Paciente doadora renal: nefrectomia esquerda em 2018 para transplante intervivos (receptor: filho). Hipertensão arterial controlada com losartana. Sem diabetes. Creatinina 1,1 mg/dL em 09/11/2026, estável em relação aos últimos 3 anos. Urina tipo 1 sem hematúria. Queixa de dor abdominal difusa e distensão há 1 mês. Colonoscopia de 2024 sem alterações. Solicito TC de abdome total sem contraste."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, sem contraste endovenoso.\n\nRELATÓRIO: Fígado de dimensões normais e contornos regulares. Vesícula biliar com cálculo de 1,0 cm, sem sinais inflamatórios. Pâncreas e baço sem alterações. Rins tópicos, de dimensões e contornos normais, sem cálculos ou hidronefrose. Adrenais sem alterações. Alças intestinais de calibre normal, sem espessamentos parietais. Sem líquido livre.\n\nIMPRESSÃO: Colelitíase sem sinais de colecistite."
+}

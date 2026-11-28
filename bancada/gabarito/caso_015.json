@@ -1,0 +1,13 @@
+{
+  "id": "caso_015",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "neoplasia_sitios",
+      "trecho_rascunho": "Lesão na zona periférica direita da próstata compatível com a neoplasia conhecida.",
+      "fato": "Adenocarcinoma de próstata em estadiamento; o rascunho não descreve extensão extraprostática, vesículas seminais, linfonodos pélvicos nem ossos.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

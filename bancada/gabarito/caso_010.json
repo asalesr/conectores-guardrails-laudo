@@ -1,0 +1,13 @@
+{
+  "id": "caso_010",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "crescimento_omitido",
+      "trecho_rascunho": "Nódulo na adrenal esquerda, medindo 2,9 cm, com densidade de 8 UH na fase sem contraste, estável em relação ao exame anterior.",
+      "fato": "O nódulo media 1,8 cm em 14/06/2025; o rascunho traz 2,9 cm e o descreve como estável.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

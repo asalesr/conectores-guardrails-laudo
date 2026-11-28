@@ -1,0 +1,13 @@
+{
+  "id": "caso_014",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "neoplasia_sitios",
+      "trecho_rascunho": "Lesão parietal do cólon sigmoide compatível com a neoplasia conhecida.",
+      "fato": "Adenocarcinoma de sigmoide em estadiamento; o rascunho não descreve fígado, linfonodos nem peritônio.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

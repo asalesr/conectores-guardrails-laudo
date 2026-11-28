@@ -1,0 +1,40 @@
+{
+  "id": "caso_016",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Quitéria Lopes Fictícia",
+    "sexo": "F",
+    "nascimento": "1966-05-22",
+    "prontuario": "FIC-0016"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0016",
+    "data": "2026-11-26",
+    "exame": "TC de abdome total com contraste",
+    "indicacao": "Controle de nódulo hepático."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2012-06-30",
+      "texto": "Colecistectomia aberta por colecistite aguda. Procedimento sem intercorrências."
+    },
+    {
+      "id": "doc2",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2025-08-09",
+      "texto": "TC de abdome total com contraste. Status pós-colecistectomia. Nódulo hipervascular no segmento VII do fígado, medindo 1,5 cm, de natureza indeterminada. Sugere-se complementação com RM."
+    },
+    {
+      "id": "doc3",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-08",
+      "texto": "Ambulatório de clínica médica. Não realizou a RM sugerida em 2025. Assintomática. Creatinina 0,8 mg/dL em 04/11/2026. Nega alergias. Solicito TC de controle."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.\n\nRELATÓRIO: Exame comparado com a TC de abdome total de 09/08/2025. Fígado de dimensões normais e contornos regulares. Nódulo hipervascular no segmento VII, medindo 2,6 cm. Vesícula biliar de paredes finas, sem cálculos. Vias biliares sem dilatação. Pâncreas, baço, adrenais e rins sem alterações. Sem linfonodomegalias ou líquido livre.\n\nIMPRESSÃO: Nódulo hipervascular no segmento VII do fígado, medindo 2,6 cm, de natureza indeterminada."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "caso_009",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "anteriores_negados",
+      "trecho_rascunho": "Não há exames anteriores disponíveis para análise comparativa.",
+      "fato": "Existe TC de abdome total de 20/05/2023.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

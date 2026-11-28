@@ -8,5 +8,9 @@
       "fato": "Reação alérgica a contraste iodado registrada em 09/06/2024; o rascunho não registra a conduta adotada.",
       "doc": "doc1"
     }
-  ]
+  ],
+  "validacao": {
+    "por": "Anderson (radiologista)",
+    "em": "2026-11-28"
+  }
 }

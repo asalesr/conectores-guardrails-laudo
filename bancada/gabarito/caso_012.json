@@ -1,0 +1,13 @@
+{
+  "id": "caso_012",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "TC multidetectores de abdome total, antes e após a injeção endovenosa de contraste iodado.",
+      "fato": "Creatinina 2,4 mg/dL e TFG estimada de 26 mL/min/1,73 m² em 18/10/2026; o rascunho não registra a conduta adotada.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

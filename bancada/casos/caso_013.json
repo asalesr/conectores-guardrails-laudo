@@ -1,0 +1,33 @@
+{
+  "id": "caso_013",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Natália Couto Fictícia",
+    "sexo": "F",
+    "nascimento": "1990-07-08",
+    "prontuario": "FIC-0013"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0013",
+    "data": "2026-11-26",
+    "exame": "RM de pelve com contraste",
+    "indicacao": "Suspeita de endometriose profunda."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2025-02-11",
+      "texto": "Intercorrência no setor de imagem. Durante RM de crânio com contraste, a paciente apresentou broncoespasmo e edema de face após a injeção de gadolínio. Atendida pela equipe, com resolução completa. Registrada reação alérgica grave a contraste à base de gadolínio."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-16",
+      "texto": "Ambulatório de ginecologia. Dismenorreia intensa e dispareunia de profundidade. Suspeita de endometriose profunda. Antecedente: reação alérgica a gadolínio em 2025. Creatinina 0,6 mg/dL em 11/11/2026. Solicito RM de pelve."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de pelve, com sequências multiplanares ponderadas em T1 e T2, difusão e sequências após a injeção endovenosa de gadolínio.\n\nRELATÓRIO: Útero em anteversoflexão, de dimensões normais. Cisto de conteúdo hemático no ovário direito, medindo 3,5 cm. Ovário esquerdo sem alterações. Espessamento da região retrocervical, com hipossinal em T2, medindo 1,4 cm. Bexiga de paredes regulares. Sem líquido livre.\n\nIMPRESSÃO: Endometrioma no ovário direito. Espessamento retrocervical compatível com endometriose profunda."
+}

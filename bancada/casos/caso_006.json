@@ -1,0 +1,33 @@
+{
+  "id": "caso_006",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Flávia Reis Fictícia",
+    "sexo": "F",
+    "nascimento": "1971-09-04",
+    "prontuario": "FIC-0006"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0006",
+    "data": "2026-11-24",
+    "exame": "RM de pelve com contraste",
+    "indicacao": "Dor pélvica crônica há 4 meses."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "descricao_cirurgica",
+      "fonte": "AGHUX (fictício)",
+      "data": "2022-03-18",
+      "texto": "Histerectomia total abdominal com salpingectomia bilateral por leiomiomatose uterina sintomática. Ovários preservados. Procedimento sem intercorrências."
+    },
+    {
+      "id": "doc2",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-12",
+      "texto": "Ambulatório de ginecologia. Dor pélvica crônica há 4 meses, sem relação com evacuação ou micção. Antecedentes: histerectomia total em 2022, com ovários preservados; hipotireoidismo em uso de levotiroxina. Creatinina 0,7 mg/dL em 10/11/2026. Nega alergias. Solicito RM de pelve."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de pelve, com sequências multiplanares ponderadas em T1 e T2, difusão e sequências após a injeção endovenosa de gadolínio.\n\nRELATÓRIO: Útero em anteversoflexão, de dimensões normais, com miométrio de sinal homogêneo e endométrio fino. Ovário direito de dimensões normais, com folículos. Cisto simples de 3,1 cm no ovário esquerdo. Bexiga de paredes regulares. Sem líquido livre ou linfonodomegalias pélvicas.\n\nIMPRESSÃO: Cisto simples no ovário esquerdo."
+}

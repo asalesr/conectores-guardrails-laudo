@@ -1,0 +1,13 @@
+{
+  "id": "caso_013",
+  "controle": false,
+  "erros": [
+    {
+      "guardrail": "contraste_sem_registro",
+      "trecho_rascunho": "RM de pelve, com sequências multiplanares ponderadas em T1 e T2, difusão e sequências após a injeção endovenosa de gadolínio.",
+      "fato": "Reação alérgica grave a gadolínio registrada em 11/02/2025; o rascunho não registra a conduta adotada.",
+      "doc": "doc1"
+    }
+  ],
+  "validacao": null
+}

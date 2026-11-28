@@ -1,0 +1,40 @@
+{
+  "id": "caso_011",
+  "marca": "FICTÍCIO — paciente, datas e textos inventados para a bancada. Não corresponde a nenhuma pessoa real.",
+  "paciente": {
+    "nome": "Leandro Brito Fictício",
+    "sexo": "M",
+    "nascimento": "1950-04-09",
+    "prontuario": "FIC-0011"
+  },
+  "exame_atual": {
+    "accession": "FIC-A-0011",
+    "data": "2026-11-25",
+    "exame": "RM de abdome superior com contraste",
+    "indicacao": "Seguimento de lesão cística pancreática."
+  },
+  "documentos": [
+    {
+      "id": "doc1",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2024-10-02",
+      "texto": "RM de abdome superior com contraste. Lesão cística na cauda do pâncreas, medindo 1,2 cm, sem componente sólido, com comunicação com o ducto pancreático principal, que tem calibre normal."
+    },
+    {
+      "id": "doc2",
+      "tipo": "laudo_anterior",
+      "fonte": "RIS (fictício)",
+      "data": "2025-10-15",
+      "texto": "RM de abdome superior com contraste. Lesão cística na cauda do pâncreas, medindo 1,3 cm, sem alterações significativas em relação a 02/10/2024."
+    },
+    {
+      "id": "doc3",
+      "tipo": "evolucao",
+      "fonte": "AGHUX (fictício)",
+      "data": "2026-11-05",
+      "texto": "Ambulatório de cirurgia do aparelho digestivo. Seguimento de lesão cística pancreática. Assintomático. CA 19-9 normal em 10/2026. Creatinina 1,0 mg/dL em 03/11/2026. Nega alergias. Solicito RM de controle."
+    }
+  ],
+  "rascunho_laudo": "TÉCNICA: RM de abdome superior, com sequências multiplanares ponderadas em T1 e T2, colangiorressonância, difusão e estudo dinâmico após a injeção endovenosa de gadolínio.\n\nRELATÓRIO: Exame comparado com as RM de 02/10/2024 e 15/10/2025. Fígado sem lesões focais. Vias biliares sem dilatação. Lesão cística na cauda do pâncreas, medindo 2,4 cm, sem componente sólido, com comunicação com o ducto pancreático principal. Ducto pancreático principal de calibre normal. Baço, adrenais e rins sem alterações.\n\nIMPRESSÃO: Lesão cística na cauda do pâncreas, medindo 2,4 cm, sem componente sólido."
+}
