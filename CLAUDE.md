@@ -49,9 +49,10 @@ surgir a primeira dependência.
   Windows LLM_API_KEY, no escopo do usuário; nunca pedir nem exibir o valor.
   Nada foi instalado no PC de casa. A máquina para modelo local e a medida de
   velocidade continuam em aberto.
-- Estado da bancada em 28/11/2026: 20 casos; os de 1 a 5 validados pelo
-  Anderson, os de 6 a 20 esperando a conferência dele (documento em
-  bancada/casos_para_validar.md, regenerado por gerar_revisao.py). Três
+- Estado da bancada em 28/11/2026: 20 casos, todos com gabarito
+  validado pelo Anderson nessa data (documento de leitura em
+  bancada/casos_para_validar.md, regenerado por gerar_revisao.py). Os níveis
+  de aviso do catálogo ainda são proposta, sem validação. Três
   rodadas do modelo gratuito de 30B: todos os erros plantados detectados nos
   casos rodados (14 de 20 na última; os casos 15 a 20 pararam no limite
   diário de pedidos gratuitos). Com o mesmo prompt, duas rodadas deram
