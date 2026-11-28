@@ -56,5 +56,11 @@ surgir a primeira dependência.
   Fase 1. Candidata a uma segunda família de guardrails (laudo × literatura),
   só com cópia local de versão fixa e conferência na fonte; decisão do
   Anderson, ainda não tomada.
+- Garimpo do grupo Radiologic (28/11/2026): a conversa exportada e o resumo
+  por tema estão em referencias/grupo/ (só neste computador). Ler
+  garimpo_2026-11-28.md antes de planejar a Fase 0 ou a Fase 2. Dele saíram:
+  rota por nó DICOM para os anteriores (PMID 33937854), Resolução CFM nº
+  2.454/2026 como peça da Fase 0, e os modelos candidatos da bancada
+  (Gemma 4 de 26B e Qwen 3.8 de 27B, nomes a conferir no catálogo).
 - O gancho do GitHub trata ".env.exemplo" como arquivo de segredo; por isso
   o modelo de configuração se chama ".env.example".
