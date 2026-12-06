@@ -1,8 +1,7 @@
-# Conectores e guardrails de laudo — UDI/HUCFF
+# Conectores e guardrails de laudo
 
 Contexto completo: HANDOFF_IA_local_guardrails.md (ler antes de propor código).
-Foco: conectores somente-leitura (anteriores no Orthanc/PACS Philips, laudos
-no RIS, contexto clínico no AGHUX), resumo com modelo local e guardrails.
+Foco: conectores somente-leitura (exames anteriores no PACS, laudos no RIS, contexto clínico no prontuário eletrônico), resumo com modelo local e guardrails.
 
 ## Regras que não mudam
 1. Nenhum dado real de paciente nesta fase. Só caso fictício ou paciente de
@@ -18,12 +17,11 @@ no RIS, contexto clínico no AGHUX), resumo com modelo local e guardrails.
 - Se aparecer dado real (HAR, print, laudo, log), parar e avisar; não ler,
   não resumir, não copiar.
 - HAR só de paciente de teste e com tokens e cookies removidos antes.
-- Conectores são somente-leitura. Nenhum código escreve em PACS, RIS ou AGHUX.
+- Conectores são somente-leitura. Nenhum código escreve em PACS ou RIS.
 - Cruzamento de paciente entre sistemas: na dúvida, não juntar.
 
 ## Fases
-Fase atual: 1 (bancada, dados fictícios). Não iniciar a Fase 2 sem a
-governança da Fase 0 (SEI, DPO, conta de serviço) e o ok explícito do Anderson.
+Fase atual: 1 (bancada, dados fictícios). Não iniciar a Fase 2 sem a governança da Fase 0 (processo administrativo interno, DPO, conta de serviço) e o ok explícito do Anderson.
 
 ## Conteúdo médico
 O Anderson valida os casos fictícios, os erros plantados e a lista de
@@ -37,12 +35,10 @@ Os scripts da bancada usam só a biblioteca padrão; o .venv nasce quando
 surgir a primeira dependência.
 
 ## Decisões e ambiente (respostas do Anderson em 24/11/2026)
-- Escopo: Orthanc/PACS Philips, laudos anteriores e AGHUX. Tasy e MV ficam
-  fora (são de um colega do grupo; o nome da pasta é herança).
-- Laudos anteriores: o Philips tem a página de laudo (report), mas não é um
-  RIS propriamente dito. Os laudos têm backup incremental no "superdell".
+- Escopo: PACS, laudos anteriores e prontuário eletrônico. Outros sistemas de prontuário ficam fora do escopo.
+- Laudos anteriores: o PACS tem uma página de laudo (report), mas não é um RIS propriamente dito. Os laudos têm backup incremental local.
   A rota do conector de laudos ainda não foi definida.
-- Mac Pro 2019: é da UDI e fica no HUCFF; não está disponível fora de lá.
+- A máquina do laboratório fica no hospital; não está disponível fora de lá.
 - Bancada da Fase 1 (decidido em 28/11/2026): primeira passada pelo
   OpenRouter, só com casos fictícios e preferência por custo zero (variantes
   ":free"; conta sem créditos). A chave fica na variável de ambiente do
@@ -71,7 +67,7 @@ surgir a primeira dependência.
   tem variante gratuita.
 - Bancada: casos de TC e RM de abdome e pelve. O Claude redige, o Anderson
   valida o conteúdo médico antes de valer como gabarito.
-- GitHub automático: autorizado, repositório privado. O handoff e os
+- GitHub automático: autorizado, repositório público. O handoff e os
   documentos de referência ficam só neste computador.
 - Referência externa (25/11/2026): base "radref" de um colega do grupo
   (github.com/winroque/radref, resumos em inglês de classificações e valores
