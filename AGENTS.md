@@ -17,7 +17,7 @@ Foco: conectores somente-leitura (exames anteriores no PACS, laudos no RIS, cont
 - Se aparecer dado real (HAR, print, laudo, log), parar e avisar; não ler,
   não resumir, não copiar.
 - HAR só de paciente de teste e com tokens e cookies removidos antes.
-- Conectores são somente-leitura. Nenhum código escreve em PACS, RIS ou AGHUX.
+- Conectores são somente-leitura. Nenhum código escreve em PACS ou RIS.
 - Cruzamento de paciente entre sistemas: na dúvida, não juntar.
 
 ## Fases
